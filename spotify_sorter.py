@@ -9,6 +9,7 @@ from dotenv import load_dotenv
 import spotipy
 from spotipy.oauth2 import SpotifyOAuth, SpotifyOauthError
 import collections_manager
+import mixes_manager
 
 # Load environment variables from .env file
 load_dotenv()
@@ -680,6 +681,88 @@ def run_collections_menu(sp, dry_run=False):
         print("Exiting.")
 
 
+def run_mixes_menu(sp, dry_run=False):
+    """Interactive menu for creating, syncing, and expanding mixes."""
+    saved = mixes_manager.list_mixes()
+
+    print("\n" + "=" * 50)
+    print("               MIXES MENU")
+    print("=" * 50)
+
+    options = []
+    for mix in saved:
+        src_count = len(mix.get("source_collections", []))
+        track_count = len(mix.get("track_ids", []))
+        options.append({
+            "type": "manage",
+            "config": mix,
+            "display": f"Manage mix: '{mix['name']}' ({src_count} collection(s), {track_count} tracks)",
+        })
+
+    options.append({
+        "type": "create",
+        "display": "Create a new mix (combine collections + optional similar artists)",
+    })
+    options.append({
+        "type": "exit",
+        "display": "Exit",
+    })
+
+    for idx, opt in enumerate(options, 1):
+        print(f"  [{idx}] {opt['display']}")
+    print("=" * 50)
+
+    choice = input(f"\nSelect an option (1-{len(options)}): ").strip()
+    if not choice.isdigit():
+        print("Invalid input. Exiting.")
+        return
+
+    choice_idx = int(choice) - 1
+    if choice_idx < 0 or choice_idx >= len(options):
+        print("Invalid option. Exiting.")
+        return
+
+    selected = options[choice_idx]
+    if selected["type"] == "manage":
+        mix_cfg = selected["config"]
+        print(f"\nSelected Mix: '{mix_cfg['name']}' ({mix_cfg['slug']})")
+        print("Select action:")
+        print("  [1] Sync mix (merge source collections & update Spotify)")
+        print("  [2] Suggest similar artists via agy & link to mix")
+        print("  [3] Cancel")
+        act = input("Select an option (1-3): ").strip()
+        if act == "1":
+            mixes_manager.sync_mix(
+                sp,
+                mix_cfg,
+                replace_playlist_tracks_fn=replace_playlist_tracks,
+                add_playlist_items_fn=add_playlist_items,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+                dry_run=dry_run,
+            )
+        elif act == "2":
+            mixes_manager.discover_similar_artists_interactive(
+                sp,
+                mix_cfg,
+                replace_playlist_tracks_fn=replace_playlist_tracks,
+                add_playlist_items_fn=add_playlist_items,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+                dry_run=dry_run,
+            )
+        else:
+            print("Cancelled.")
+    elif selected["type"] == "create":
+        mixes_manager.create_mix_interactive(
+            sp,
+            replace_playlist_tracks_fn=replace_playlist_tracks,
+            add_playlist_items_fn=add_playlist_items,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+            dry_run=dry_run,
+        )
+    else:
+        print("Exiting.")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Read, capture, and sort a Spotify playlist into subset playlists.")
     parser.add_argument(
@@ -724,11 +807,74 @@ def main():
         help="Manually exclude tracks from a saved collection or restore ignored tracks."
     )
     parser.add_argument(
+        "--mix",
+        nargs="?",
+        const="__menu__",
+        help="Manage mixes interactively, or pass a mix slug to sync directly."
+    )
+    parser.add_argument(
+        "--mix-new",
+        action="store_true",
+        help="Create a new mix combining saved collections."
+    )
+    parser.add_argument(
+        "--mix-suggest",
+        metavar="SLUG",
+        help="Suggest stylistically similar artists for an existing mix via agy."
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Preview collection sync changes without modifying Spotify or local state."
+        help="Preview collection or mix sync changes without modifying Spotify or local state."
     )
     args = parser.parse_args()
+
+    # Handle direct mix CLI commands
+    if args.mix_suggest:
+        mix_cfg = mixes_manager.load_mix(args.mix_suggest)
+        if not mix_cfg:
+            print(f"Error: Mix '{args.mix_suggest}' not found in {mixes_manager.MIXES_DIR}/.")
+            sys.exit(1)
+        sp = get_spotify_client()
+        mixes_manager.discover_similar_artists_interactive(
+            sp,
+            mix_cfg,
+            replace_playlist_tracks_fn=replace_playlist_tracks,
+            add_playlist_items_fn=add_playlist_items,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+            dry_run=args.dry_run,
+        )
+        sys.exit(0)
+
+    if args.mix_new:
+        sp = get_spotify_client()
+        mixes_manager.create_mix_interactive(
+            sp,
+            replace_playlist_tracks_fn=replace_playlist_tracks,
+            add_playlist_items_fn=add_playlist_items,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+            dry_run=args.dry_run,
+        )
+        sys.exit(0)
+
+    if args.mix is not None:
+        sp = get_spotify_client()
+        if args.mix == "__menu__":
+            run_mixes_menu(sp, dry_run=args.dry_run)
+        else:
+            mix_cfg = mixes_manager.load_mix(args.mix)
+            if not mix_cfg:
+                print(f"Error: Mix '{args.mix}' not found in {mixes_manager.MIXES_DIR}/.")
+                sys.exit(1)
+            mixes_manager.sync_mix(
+                sp,
+                mix_cfg,
+                replace_playlist_tracks_fn=replace_playlist_tracks,
+                add_playlist_items_fn=add_playlist_items,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+                dry_run=args.dry_run,
+            )
+        sys.exit(0)
 
     # Handle direct collection CLI commands
     if args.collection_exclude:
@@ -825,10 +971,17 @@ def main():
         saved_collections = collections_manager.list_collections()
         options.append({
             "type": "collections",
-            "display": f"Manage collections (artist/sub-artist discographies) - {len(saved_collections)} saved"
+            "display": f"Manage collections (artist discographies & media soundtracks) - {len(saved_collections)} saved"
+        })
+
+        # 5. Mixes option
+        saved_mixes = mixes_manager.list_mixes()
+        options.append({
+            "type": "mixes",
+            "display": f"Manage mixes (combined collections + similar artists) - {len(saved_mixes)} saved"
         })
         
-        # 5. Exit option
+        # 6. Exit option
         options.append({
             "type": "exit",
             "display": "Exit"
@@ -883,6 +1036,10 @@ def main():
             elif selected_opt["type"] == "collections":
                 sp = get_spotify_client()
                 run_collections_menu(sp, dry_run=args.dry_run)
+                sys.exit(0)
+            elif selected_opt["type"] == "mixes":
+                sp = get_spotify_client()
+                run_mixes_menu(sp, dry_run=args.dry_run)
                 sys.exit(0)
             else:
                 print("Exiting.")

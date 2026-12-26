@@ -14,6 +14,7 @@ It supports full, initial sorting as well as smart **incremental syncs**—allow
 - **Stateful Incremental Syncing**: Saves sorting state files in a local `states/` directory (tracked under Git). Subsequent runs identify additions or removals on the source playlist, letting you incrementally update your sorted sub-playlists on Spotify.
 - **Complete Playlist Re-sorting**: Allows you to perform a full re-sort from scratch—automatically deleting existing sub-playlists on Spotify, re-scanning the unsorted playlist, obtaining fresh AI grouping proposals, and creating updated sub-playlists with new descriptions, titles, and track assignments.
 - **Artist & Sub-Artist Collections**: Builds and semi-automatically maintains chronological discography playlists across one or more artists and sub-artists, keeping first-appearance original releases via base-title clustering and optional `agy` semantic filtering.
+- **Mixes (Combined Collections + Similar Artists)**: Combines multiple saved collections into a single Spotify playlist (`interleaved`, `chronological`, or `grouped`) and uses `agy` to suggest stylistically similar artists to add as linked collections.
 - **Out-of-Sync Verification**: Automatically detects if you've made manual modifications to target playlists directly on Spotify. Offers choices to either revert Spotify to match your local state or update your local state to adopt your Spotify changes.
 - **Timestamps**: Programmatically maintains a `(Last sorted: YYYY-MM-DD HH:MM)` tag at the end of every sub-playlist's description, keeping you informed of when edits occurred.
 - **NixOS Dev Support**: Native, reproducible development environment via `shell.nix`.
@@ -23,10 +24,12 @@ It supports full, initial sorting as well as smart **incremental syncs**—allow
 ## Project Structure
 - **[spotify_sorter.py](spotify_sorter.py)**: The main script handling Spotify Web API requests, CLI parsing, AI prompt formatting, diffing logic, and state management.
 - **[collections_manager.py](collections_manager.py)**: Collection management module handling artist discography scans, chronological sorting, base-title clustering, and semantic variant filtering.
+- **[mixes_manager.py](mixes_manager.py)**: Mix management module combining multiple saved collections and suggesting stylistically similar artists via `agy`.
 - **[shell.nix](shell.nix)**: The Nix shell configuration pinning Python and its dependencies (`spotipy` and `python-dotenv`).
 - **[requirements.txt](requirements.txt)**: Python package dependencies (for non-Nix users).
 - **[states/](states/)**: Dedicated folder tracking the sorted track states mapped to their Spotify playlist IDs.
 - **[collections/](collections/)**: Folder storing per-collection artist configs, rules, and sync state files.
+- **[mixes/](mixes/)**: Folder storing combined mix configs and sync state files.
 - **[playlist_tracks.json](playlist_tracks.json)**: Cache containing details of the last fetched playlist (excluded from version control).
 
 ---
@@ -143,6 +146,25 @@ Collections use a two-stage original-release filter:
 2. **Semantic AI Review (`agy`)**: Reviews newly discovered candidates to catch remaining non-original variants (such as translated titles with different base words or standalone commentary tracks).
 
 During preview, you can accept all additions (`y`), reject specific tracks into a persistent `ignored_track_ids` list (`r`), or cancel (`n`).
+
+---
+
+## Mixes (Combined Collections)
+
+Combine multiple saved collections (e.g., `jn` + `sh`) into one Spotify playlist with `interleaved`, `chronological`, or `grouped` ordering, and discover stylistically similar artists via `agy`:
+```bash
+# Open the interactive mixes menu
+python spotify_sorter.py --mix
+
+# Create a new mix interactively
+python spotify_sorter.py --mix-new
+
+# Sync a saved mix by slug (add --dry-run to preview)
+python spotify_sorter.py --mix indie-dream --dry-run
+
+# Suggest similar artists for an existing mix
+python spotify_sorter.py --mix-suggest indie-dream
+```
 
 ---
 
