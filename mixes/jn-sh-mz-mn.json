@@ -1,6 +1,6 @@
 {
-  "slug": "jn-sh-mz",
-  "name": "jn-sh-mz",
+  "slug": "jn-sh-mz-mn",
+  "name": "jn-sh-mz-mn",
   "target_playlist_id": null,
   "source_collections": [
     "jn",
@@ -11,6 +11,11 @@
       "id": null,
       "name": "MIZUKI",
       "short_name": "mz"
+    },
+    {
+      "id": "077Uh1goMP4hr0IPdrEruw",
+      "name": "min.a",
+      "short_name": "mn"
     }
   ],
   "order_mode": "interleaved",
