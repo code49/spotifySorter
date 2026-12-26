@@ -1,0 +1,182 @@
+{
+  "slug": "mw",
+  "name": "mw",
+  "collection_type": "artist",
+  "target_playlist_id": "462qjocXRN1TFOrld8XikF",
+  "artists": [
+    {
+      "id": "08hHTBHlv0WRXWlyrsb6Kv",
+      "name": "MEOVV"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [
+    "72gPDy1zVt95zVNali0IhK",
+    "1H9C0PyfQAxiMBKvvDZK9N",
+    "0u18ibQ2zk470oLSP3D5WR",
+    "2nopDUxom21JoMzFXj9wS0",
+    "63gioPx2WipyXiigLMf1nB",
+    "4VX9wdGq9ZCvTr5qcLA2T3",
+    "1Y1FyGpSV8yGXFsbPHUpXV",
+    "3uqgFeHo4Jr1D3gVIHQlD7",
+    "0oFpuvfX2uwcuIGTMJr2kt",
+    "6Ja4MH8qIfhVABsb9Kxjjr",
+    "5gLcxDB1llwMy1k54kc7nH",
+    "6cbQ7ZSV5BfLMQVa8N29eV",
+    "7cD0yXDibIKoPepD3hMuXx",
+    "3P2MygdWs8lorZnwV3KrsJ",
+    "5tgjfuUxt53FdDWkUQTEFj"
+  ],
+  "tracks": [
+    {
+      "id": "72gPDy1zVt95zVNali0IhK",
+      "name": "MEOW",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2024-09-06",
+      "album_name": "MEOW"
+    },
+    {
+      "id": "1H9C0PyfQAxiMBKvvDZK9N",
+      "name": "TOXIC",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2024-11-18",
+      "album_name": "TOXIC"
+    },
+    {
+      "id": "0u18ibQ2zk470oLSP3D5WR",
+      "name": "BODY",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2024-11-18",
+      "album_name": "TOXIC"
+    },
+    {
+      "id": "2nopDUxom21JoMzFXj9wS0",
+      "name": "HANDS UP",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2025-04-28",
+      "album_name": "HANDS UP"
+    },
+    {
+      "id": "63gioPx2WipyXiigLMf1nB",
+      "name": "DROP TOP",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2025-05-12",
+      "album_name": "MY EYES OPEN VVIDE"
+    },
+    {
+      "id": "4VX9wdGq9ZCvTr5qcLA2T3",
+      "name": "LIT RIGHT NOW",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2025-05-12",
+      "album_name": "MY EYES OPEN VVIDE"
+    },
+    {
+      "id": "1Y1FyGpSV8yGXFsbPHUpXV",
+      "name": "ME ME ME",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2025-07-29",
+      "album_name": "ME ME ME"
+    },
+    {
+      "id": "3uqgFeHo4Jr1D3gVIHQlD7",
+      "name": "BURNING UP",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2025-10-14",
+      "album_name": "BURNING UP"
+    },
+    {
+      "id": "0oFpuvfX2uwcuIGTMJr2kt",
+      "name": "Hit 'Em",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-06-01",
+      "album_name": "BITE NOW"
+    },
+    {
+      "id": "6Ja4MH8qIfhVABsb9Kxjjr",
+      "name": "DDI RO RI",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-06-01",
+      "album_name": "BITE NOW"
+    },
+    {
+      "id": "5gLcxDB1llwMy1k54kc7nH",
+      "name": "In my hands",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-06-01",
+      "album_name": "BITE NOW"
+    },
+    {
+      "id": "6cbQ7ZSV5BfLMQVa8N29eV",
+      "name": "Favorite song",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-06-01",
+      "album_name": "BITE NOW"
+    },
+    {
+      "id": "7cD0yXDibIKoPepD3hMuXx",
+      "name": "Revenge",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-06-01",
+      "album_name": "BITE NOW"
+    },
+    {
+      "id": "3P2MygdWs8lorZnwV3KrsJ",
+      "name": "GO HARD",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-10-12",
+      "album_name": "GO HARD"
+    },
+    {
+      "id": "5tgjfuUxt53FdDWkUQTEFj",
+      "name": "Indestructible",
+      "artists": [
+        "MEOVV"
+      ],
+      "release_date": "2026-10-12",
+      "album_name": "GO HARD"
+    }
+  ],
+  "last_synced": "2026-12-25 19:36"
+}

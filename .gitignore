@@ -2,5 +2,6 @@
 __pycache__/
 .env
 playlist_tracks.json
+album_cache.json
 .cache
 *.pyc

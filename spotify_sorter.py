@@ -7,7 +7,8 @@ import re
 from datetime import datetime
 from dotenv import load_dotenv
 import spotipy
-from spotipy.oauth2 import SpotifyOAuth
+from spotipy.oauth2 import SpotifyOAuth, SpotifyOauthError
+import collections_manager
 
 # Load environment variables from .env file
 load_dotenv()
@@ -45,8 +46,21 @@ def get_spotify_client():
         scope=" ".join(scopes),
         open_browser=True
     )
+
+    # Validate cached token upfront; if revoked/expired, clear .cache and re-authenticate cleanly
+    try:
+        cached = auth_manager.cache_handler.get_cached_token()
+        if cached:
+            auth_manager.validate_token(cached)
+    except SpotifyOauthError as e:
+        cache_path = getattr(auth_manager.cache_handler, "cache_path", ".cache")
+        print(f"\nCached Spotify token is invalid ({e}). Removing '{cache_path}' to re-authenticate...")
+        if cache_path and os.path.exists(cache_path):
+            os.remove(cache_path)
+        auth_manager.get_access_token(as_dict=False)
     
-    return spotipy.Spotify(auth_manager=auth_manager)
+    # Disable automatic long 429 sleeps (Spotify can return 24-hour Retry-After headers)
+    return spotipy.Spotify(auth_manager=auth_manager, retries=0, status_retries=0)
 
 def get_playlist_tracks(sp, playlist_id):
     """Fetches all tracks from a playlist, handling API pagination."""
@@ -203,13 +217,9 @@ def save_sorting_state(input_playlist_id, input_playlist_name, created_playlists
     except Exception as e:
         print(f"Failed to save sorting state: {e}")
 
-def prompt_git_commit_and_push(playlist_id, playlist_name):
-    """Asks the user if they want to commit the state file and push it to GitHub."""
-    if not playlist_id:
-        return
-    
-    filename = os.path.join(STATES_DIR, f"sorting_state_{playlist_id}.json")
-    if not os.path.exists(filename):
+def prompt_git_commit_and_push_path(filename, commit_message):
+    """Asks the user if they want to commit a tracked JSON file and push it to GitHub."""
+    if not filename or not os.path.exists(filename):
         return
 
     # Check if git is available and if we are inside a git repository
@@ -224,7 +234,7 @@ def prompt_git_commit_and_push(playlist_id, playlist_name):
         return
 
     try:
-        # Check if the specific state file has changes (modified or untracked)
+        # Check if the specific file has changes (modified or untracked)
         result = subprocess.run(
             ["git", "status", "--porcelain", filename],
             stdout=subprocess.PIPE,
@@ -237,17 +247,16 @@ def prompt_git_commit_and_push(playlist_id, playlist_name):
     except subprocess.CalledProcessError:
         return
 
-    # If we reach here, there are changes to the state file.
-    print(f"\nDetected changes to sorting state file: {filename}")
+    # If we reach here, there are changes to the file.
+    print(f"\nDetected changes to state file: {filename}")
     confirm = input("Would you like to commit the state and push it to GitHub? (y/n): ").strip().lower()
     if confirm == 'y':
         try:
-            # 1. Stage the state file
+            # 1. Stage the file
             print(f"Staging {filename}...")
             subprocess.run(["git", "add", filename], check=True)
             
-            # 2. Commit the state file
-            commit_message = f"Update sorting state for playlist '{playlist_name}'"
+            # 2. Commit the file
             print(f"Committing changes: \"{commit_message}\"...")
             subprocess.run(["git", "commit", "-m", commit_message], check=True)
             
@@ -268,6 +277,13 @@ def prompt_git_commit_and_push(playlist_id, playlist_name):
         except subprocess.CalledProcessError as e:
             print(f"\nGit operation failed: {e}")
             print("Please resolve manually or verify your SSH/HTTPS authentication credentials.")
+
+def prompt_git_commit_and_push(playlist_id, playlist_name):
+    """Asks the user if they want to commit the state file and push it to GitHub."""
+    if not playlist_id:
+        return
+    filename = os.path.join(STATES_DIR, f"sorting_state_{playlist_id}.json")
+    prompt_git_commit_and_push_path(filename, f"Update sorting state for playlist '{playlist_name}'")
 
 def query_ai_for_sorting(tracks, query_instruction=None, existing_playlists=None):
     """Invokes the Antigravity CLI to categorize tracks based on user query instructions."""
@@ -579,6 +595,91 @@ def get_cached_playlist_info(output_file):
             pass
     return None
 
+def run_collections_menu(sp, dry_run=False):
+    """Interactive menu for creating and syncing artist/sub-artist collections."""
+    saved = collections_manager.list_collections()
+
+    print("\n" + "=" * 50)
+    print("             COLLECTIONS MENU")
+    print("=" * 50)
+
+    options = []
+    for col in saved:
+        col_type = col.get("collection_type", "artist")
+        track_count = len(col.get("track_ids", []))
+        if col_type == "media":
+            source_summary = f"{len(col.get('albums', []))} album(s)"
+        else:
+            source_summary = f"{len(col.get('artists', []))} artist(s)"
+        options.append({
+            "type": "sync",
+            "config": col,
+            "display": f"Manage [{col_type}]: '{col['name']}' ({source_summary}, {track_count} tracks)",
+        })
+
+    options.append({
+        "type": "create",
+        "display": "Create a new collection (artist discography or media soundtrack)",
+    })
+    options.append({
+        "type": "exit",
+        "display": "Exit",
+    })
+
+    for idx, opt in enumerate(options, 1):
+        print(f"  [{idx}] {opt['display']}")
+    print("=" * 50)
+
+    choice = input(f"\nSelect an option (1-{len(options)}): ").strip()
+    if not choice.isdigit():
+        print("Invalid input. Exiting.")
+        return
+
+    choice_idx = int(choice) - 1
+    if choice_idx < 0 or choice_idx >= len(options):
+        print("Invalid option. Exiting.")
+        return
+
+    selected = options[choice_idx]
+    if selected["type"] == "sync":
+        col_cfg = selected["config"]
+        print(f"\nSelected Collection: '{col_cfg['name']}' ({col_cfg['slug']})")
+        print("Select action:")
+        print("  [1] Sync collection (scan discography & update Spotify)")
+        print("  [2] Manage manual excludes (exclude tracks / restore ignored tracks)")
+        print("  [3] Cancel")
+        act = input("Select an option (1-3): ").strip()
+        if act == "1":
+            collections_manager.sync_collection(
+                sp,
+                col_cfg,
+                replace_playlist_tracks_fn=replace_playlist_tracks,
+                add_playlist_items_fn=add_playlist_items,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+                dry_run=dry_run,
+            )
+        elif act == "2":
+            collections_manager.manage_collection_excludes(
+                sp,
+                col_cfg,
+                remove_playlist_items_fn=remove_playlist_items,
+                get_playlist_tracks_fn=get_playlist_tracks,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+            )
+        else:
+            print("Cancelled.")
+    elif selected["type"] == "create":
+        collections_manager.create_collection_interactive(
+            sp,
+            replace_playlist_tracks_fn=replace_playlist_tracks,
+            add_playlist_items_fn=add_playlist_items,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+            dry_run=dry_run,
+        )
+    else:
+        print("Exiting.")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Read, capture, and sort a Spotify playlist into subset playlists.")
     parser.add_argument(
@@ -606,7 +707,73 @@ def main():
         "--query",
         help="Provide specific instructions for AI sorting (e.g., 'group by decade', 'acoustic vs electronic'). Use 'force' to reset existing sort state."
     )
+    parser.add_argument(
+        "--collection",
+        nargs="?",
+        const="__menu__",
+        help="Manage collections interactively, or pass a collection slug to sync directly."
+    )
+    parser.add_argument(
+        "--collection-new",
+        action="store_true",
+        help="Create a new artist/sub-artist collection interactively."
+    )
+    parser.add_argument(
+        "--collection-exclude",
+        metavar="SLUG",
+        help="Manually exclude tracks from a saved collection or restore ignored tracks."
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Preview collection sync changes without modifying Spotify or local state."
+    )
     args = parser.parse_args()
+
+    # Handle direct collection CLI commands
+    if args.collection_exclude:
+        config = collections_manager.load_collection(args.collection_exclude)
+        if not config:
+            print(f"Error: Collection '{args.collection_exclude}' not found in {collections_manager.COLLECTIONS_DIR}/.")
+            sys.exit(1)
+        sp = get_spotify_client()
+        collections_manager.manage_collection_excludes(
+            sp,
+            config,
+            remove_playlist_items_fn=remove_playlist_items,
+            get_playlist_tracks_fn=get_playlist_tracks,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+        )
+        sys.exit(0)
+    if args.collection_new:
+        sp = get_spotify_client()
+        collections_manager.create_collection_interactive(
+            sp,
+            replace_playlist_tracks_fn=replace_playlist_tracks,
+            add_playlist_items_fn=add_playlist_items,
+            git_prompt_fn=prompt_git_commit_and_push_path,
+            dry_run=args.dry_run,
+        )
+        sys.exit(0)
+
+    if args.collection is not None:
+        sp = get_spotify_client()
+        if args.collection == "__menu__":
+            run_collections_menu(sp, dry_run=args.dry_run)
+        else:
+            config = collections_manager.load_collection(args.collection)
+            if not config:
+                print(f"Error: Collection '{args.collection}' not found in {collections_manager.COLLECTIONS_DIR}/.")
+                sys.exit(1)
+            collections_manager.sync_collection(
+                sp,
+                config,
+                replace_playlist_tracks_fn=replace_playlist_tracks,
+                add_playlist_items_fn=add_playlist_items,
+                git_prompt_fn=prompt_git_commit_and_push_path,
+                dry_run=args.dry_run,
+            )
+        sys.exit(0)
     
     is_resort_requested = args.resort or (args.query == "force")
     tracks = []
@@ -653,8 +820,15 @@ def main():
             "type": "new",
             "display": "Sort a new playlist (from URL, URI, or ID)"
         })
+
+        # 4. Collections option
+        saved_collections = collections_manager.list_collections()
+        options.append({
+            "type": "collections",
+            "display": f"Manage collections (artist/sub-artist discographies) - {len(saved_collections)} saved"
+        })
         
-        # 4. Exit option
+        # 5. Exit option
         options.append({
             "type": "exit",
             "display": "Exit"
@@ -706,6 +880,10 @@ def main():
                     print("Error: No playlist provided.")
                     sys.exit(1)
                 playlist_id = extract_playlist_id(playlist_input)
+            elif selected_opt["type"] == "collections":
+                sp = get_spotify_client()
+                run_collections_menu(sp, dry_run=args.dry_run)
+                sys.exit(0)
             else:
                 print("Exiting.")
                 sys.exit(0)

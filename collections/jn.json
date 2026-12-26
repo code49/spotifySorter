@@ -1,0 +1,142 @@
+{
+  "slug": "jn",
+  "name": "jn",
+  "collection_type": "artist",
+  "target_playlist_id": "2HolhCyPRXCskozf5qx1wi",
+  "artists": [
+    {
+      "id": "0ASHjw005tamStRlTVFwKG",
+      "name": "Jeena"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [
+    "4e1tzRx6ILKkLYvTQzOg55",
+    "1PtlEQB07a2O1ZpcTGpGWx",
+    "6RmUQLMhSYchblq4hu5YYl",
+    "1h9bWGOMsk93eongcnuNLr",
+    "6o234fdT6LUyELoBfBOlEv",
+    "46E8BIFdHDpNQ97R4d9WTS",
+    "1XCssvk9cFVDEEzyuqWMIu",
+    "4dSqa6bIg9HDjEq13uyaQA",
+    "5erQ1cs2p9TFfzkA8c8Lpl",
+    "1K80GBBo0Oan7T9g04E0zP",
+    "3wvCURwwhXFnDAX9DhGsfC"
+  ],
+  "tracks": [
+    {
+      "id": "4e1tzRx6ILKkLYvTQzOg55",
+      "name": "Ocean",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2023-11-09",
+      "album_name": "Ocean"
+    },
+    {
+      "id": "1PtlEQB07a2O1ZpcTGpGWx",
+      "name": "Broken House",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2024-01-26",
+      "album_name": "Broken House"
+    },
+    {
+      "id": "6RmUQLMhSYchblq4hu5YYl",
+      "name": "TV Families",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-04-04",
+      "album_name": "TV Families"
+    },
+    {
+      "id": "1h9bWGOMsk93eongcnuNLr",
+      "name": "Flourish",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-06-06",
+      "album_name": "Flourish"
+    },
+    {
+      "id": "6o234fdT6LUyELoBfBOlEv",
+      "name": "The Train",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-08-01",
+      "album_name": "For What It's Worth"
+    },
+    {
+      "id": "46E8BIFdHDpNQ97R4d9WTS",
+      "name": "Forgetting",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-08-01",
+      "album_name": "For What It's Worth"
+    },
+    {
+      "id": "1XCssvk9cFVDEEzyuqWMIu",
+      "name": "FLOOD",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-02-27",
+      "album_name": "FLOOD"
+    },
+    {
+      "id": "4dSqa6bIg9HDjEq13uyaQA",
+      "name": "SICK KINDA FEELING",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-05-08",
+      "album_name": "SICK KINDA FEELING"
+    },
+    {
+      "id": "5erQ1cs2p9TFfzkA8c8Lpl",
+      "name": "WEATHER",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-09-11",
+      "album_name": "WEATHER"
+    },
+    {
+      "id": "1K80GBBo0Oan7T9g04E0zP",
+      "name": "LEAVE MY BODY",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-11-13",
+      "album_name": "To Know My Name"
+    },
+    {
+      "id": "3wvCURwwhXFnDAX9DhGsfC",
+      "name": "SAY IT PRETTY",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-11-13",
+      "album_name": "To Know My Name"
+    }
+  ],
+  "last_synced": "2026-12-25 19:35"
+}

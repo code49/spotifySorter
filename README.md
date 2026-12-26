@@ -13,6 +13,7 @@ It supports full, initial sorting as well as smart **incremental syncs**—allow
 - **Custom Sort Queries**: Direct the AI's sorting criteria using customized rules (e.g., `group by decade` or `separate into chill pop, acoustic, and high-energy rock`).
 - **Stateful Incremental Syncing**: Saves sorting state files in a local `states/` directory (tracked under Git). Subsequent runs identify additions or removals on the source playlist, letting you incrementally update your sorted sub-playlists on Spotify.
 - **Complete Playlist Re-sorting**: Allows you to perform a full re-sort from scratch—automatically deleting existing sub-playlists on Spotify, re-scanning the unsorted playlist, obtaining fresh AI grouping proposals, and creating updated sub-playlists with new descriptions, titles, and track assignments.
+- **Artist & Sub-Artist Collections**: Builds and semi-automatically maintains chronological discography playlists across one or more artists and sub-artists, keeping first-appearance original releases via base-title clustering and optional `agy` semantic filtering.
 - **Out-of-Sync Verification**: Automatically detects if you've made manual modifications to target playlists directly on Spotify. Offers choices to either revert Spotify to match your local state or update your local state to adopt your Spotify changes.
 - **Timestamps**: Programmatically maintains a `(Last sorted: YYYY-MM-DD HH:MM)` tag at the end of every sub-playlist's description, keeping you informed of when edits occurred.
 - **NixOS Dev Support**: Native, reproducible development environment via `shell.nix`.
@@ -21,9 +22,11 @@ It supports full, initial sorting as well as smart **incremental syncs**—allow
 
 ## Project Structure
 - **[spotify_sorter.py](spotify_sorter.py)**: The main script handling Spotify Web API requests, CLI parsing, AI prompt formatting, diffing logic, and state management.
+- **[collections_manager.py](collections_manager.py)**: Collection management module handling artist discography scans, chronological sorting, base-title clustering, and semantic variant filtering.
 - **[shell.nix](shell.nix)**: The Nix shell configuration pinning Python and its dependencies (`spotipy` and `python-dotenv`).
 - **[requirements.txt](requirements.txt)**: Python package dependencies (for non-Nix users).
 - **[states/](states/)**: Dedicated folder tracking the sorted track states mapped to their Spotify playlist IDs.
+- **[collections/](collections/)**: Folder storing per-collection artist configs, rules, and sync state files.
 - **[playlist_tracks.json](playlist_tracks.json)**: Cache containing details of the last fetched playlist (excluded from version control).
 
 ---
@@ -115,6 +118,31 @@ This will:
 2. Query AI for a fresh sorting breakdown with updated names, descriptions, and song assignments.
 3. Display the proposed sub-playlists and prompt for confirmation.
 4. Create the new sub-playlists on Spotify, then delete the previously created sub-playlists and update your local state.
+
+---
+
+## Collections (Artist Discographies & Media Soundtracks)
+
+Create and sync chronological playlists for either **artist/sub-artist discographies** (e.g., LE SSERAFIM + HUH YUNJIN + KIM CHAEWON) or **media/film/TV soundtracks** (e.g., Arcane Season 1 & 2):
+```bash
+# Open the interactive collections menu
+python spotify_sorter.py --collection
+
+# Create a new collection interactively
+python spotify_sorter.py --collection-new
+
+# Sync a saved collection by slug (add --dry-run to preview without modifying Spotify)
+python spotify_sorter.py --collection le-sserafim --dry-run
+
+# Manually exclude tracks from a saved collection or restore previously ignored tracks
+python spotify_sorter.py --collection-exclude le-sserafim
+```
+
+Collections use a two-stage original-release filter:
+1. **Base-Title Clustering**: Groups tracks by normalized base title (stripping trailing parentheses, brackets, and dash suffixes) and keeps the earliest, cleanest release (so an earlier single wins over a later album re-release, remix, or alternate-language version).
+2. **Semantic AI Review (`agy`)**: Reviews newly discovered candidates to catch remaining non-original variants (such as translated titles with different base words or standalone commentary tracks).
+
+During preview, you can accept all additions (`y`), reject specific tracks into a persistent `ignored_track_ids` list (`r`), or cancel (`n`).
 
 ---
 

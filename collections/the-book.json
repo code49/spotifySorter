@@ -1,0 +1,46 @@
+{
+  "slug": "the-book",
+  "name": "the book",
+  "collection_type": "media",
+  "media_query": "YOASOBI THE BOOK",
+  "target_playlist_id": null,
+  "albums": [
+    {
+      "id": "1xhO0GSoezdPJcSuNe1ySv",
+      "name": "THE BOOK",
+      "release_date": "2021-01-06",
+      "album_type": "album"
+    },
+    {
+      "id": "5uStDUB4nlmItpz2AYlFtd",
+      "name": "THE BOOK 2",
+      "release_date": "2021-12-01",
+      "album_type": "album"
+    },
+    {
+      "id": "68w73FF3dYC6C3RWdcV0Yl",
+      "name": "THE BOOK 3",
+      "release_date": "2023-10-04",
+      "album_type": "album"
+    },
+    {
+      "id": "6wBkzKouHawAr9e7lLxZLA",
+      "name": "THE BOOK for,",
+      "release_date": "2026-06-26",
+      "album_type": "album"
+    }
+  ],
+  "rules": {
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [],
+  "tracks": [],
+  "last_synced": null
+}

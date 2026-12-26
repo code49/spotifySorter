@@ -1,0 +1,38 @@
+{
+  "slug": "ls",
+  "name": "ls",
+  "collection_type": "artist",
+  "target_playlist_id": null,
+  "artists": [
+    {
+      "id": "4SpbR6yFEvexJuaBpgAU5p",
+      "name": "LE SSERAFIM"
+    },
+    {
+      "id": "13yWtUnz63q5VIs5SwoMhy",
+      "name": "HUH YUNJIN"
+    },
+    {
+      "id": "39j6wByxxNDb92rODch4mT",
+      "name": "KIM CHAEWON"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [],
+  "tracks": [],
+  "last_synced": null
+}

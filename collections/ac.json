@@ -1,0 +1,34 @@
+{
+  "slug": "ac",
+  "name": "ac",
+  "collection_type": "media",
+  "media_query": "Arcane League of Legends",
+  "target_playlist_id": null,
+  "albums": [
+    {
+      "id": "0jV32pIk8l3vTaU3thTaW2",
+      "name": "Arcane League of Legends (Soundtrack from the Animated Series)",
+      "release_date": "2021-11-20",
+      "album_type": "album"
+    },
+    {
+      "id": "1CxQei6YVHL6PaunOZzsum",
+      "name": "Arcane League of Legends: Season 2 Original Soundtrack (Extended Edition)",
+      "release_date": "2025-03-14",
+      "album_type": "album"
+    }
+  ],
+  "rules": {
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [],
+  "tracks": [],
+  "last_synced": null
+}

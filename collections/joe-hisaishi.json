@@ -1,0 +1,46 @@
+{
+  "slug": "joe-hisaishi",
+  "name": "joe hisaishi",
+  "collection_type": "media",
+  "media_query": "Studio Ghibli Joe Hisaishi",
+  "target_playlist_id": null,
+  "albums": [
+    {
+      "id": "2ZHxPDTCRU5STetdmXeW6p",
+      "name": "Princess Mononoke Soundtrack",
+      "release_date": "1997-07-02",
+      "album_type": "album"
+    },
+    {
+      "id": "766a5fKJYFy9ii4Kz2bQy9",
+      "name": "Spirited Away Soundtrack",
+      "release_date": "2001-07-18",
+      "album_type": "album"
+    },
+    {
+      "id": "5fqlZFKYqvkIe2jdDGt2nl",
+      "name": "Howl's Moving Castle Soundtrack",
+      "release_date": "2004-11-19",
+      "album_type": "album"
+    },
+    {
+      "id": "561qUZZO6f2sILHUMlXmlM",
+      "name": "A Symphonic Celebration - Music from the Studio Ghibli Films of Hayao Miyazaki",
+      "release_date": "2023-06-30",
+      "album_type": "album"
+    }
+  ],
+  "rules": {
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": false,
+    "ai_instructions": null
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [],
+  "tracks": [],
+  "last_synced": null
+}

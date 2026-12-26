@@ -1,0 +1,58 @@
+{
+  "slug": "rv",
+  "name": "rv",
+  "collection_type": "artist",
+  "target_playlist_id": null,
+  "artists": [
+    {
+      "id": "1z4g3DjTBBZKhvAroFlhOM",
+      "name": "Red Velvet"
+    },
+    {
+      "id": "0FRUZvZNPzM3YJMABJxf2K",
+      "name": "WENDY"
+    },
+    {
+      "id": "6bwp9ObI8FWvMPCIWVBmhl",
+      "name": "Red Velvet - IRENE & SEULGI"
+    },
+    {
+      "id": "2QM5S4yO6xHgnNvF0nbZZq",
+      "name": "SEULGI"
+    },
+    {
+      "id": "0sYpJ0nCC8AlDrZFeAA7ub",
+      "name": "JOY"
+    },
+    {
+      "id": "1FCug8HMxqearaZB5qwWQj",
+      "name": "IRENE"
+    },
+    {
+      "id": "6uNxlIP5lzPFf0BHuELOuX",
+      "name": "GOT the beat"
+    },
+    {
+      "id": "4xzwjGxzfKglU0cNW4q4l1",
+      "name": "YERI"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": false,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [],
+  "tracks": [],
+  "last_synced": null
+}

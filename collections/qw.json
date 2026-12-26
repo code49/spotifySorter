@@ -1,0 +1,382 @@
+{
+  "slug": "qw",
+  "name": "qw",
+  "collection_type": "artist",
+  "target_playlist_id": "562hDMi9KCZpVDXCcEgf1a",
+  "artists": [
+    {
+      "id": "0XufO9nLOKNN0w0qNrDrZy",
+      "name": "QWER"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [
+    "1b2jcwnf3JwuyWiG3xTPsp",
+    "2kTKlEtnGx5z8oi4O06yqC",
+    "495QLv4XTKlMgcfKXmyuwZ",
+    "39gaUtq2z4ejJbno7tWHbL",
+    "0VfOZBCILsIrkJPzw3WdvA",
+    "5QWkggSHOjxnutRfWyDpSB",
+    "3wfx8yT3cr1gfD1HZp026n",
+    "3FoJ70aZmejxNw4rJQSmgo",
+    "6K8D5xmpPbk0ql18p9E2GV",
+    "7oubiaqVBOGd91g7Qlx8jv",
+    "4eF3keUr7n9TXSl4NaZQOS",
+    "1fVhacnwF0vfWinKZ7UvGY",
+    "1lTBkwEm0wim9RsMXqtqWy",
+    "0u4W0lOcG2s68uPVxdTBGA",
+    "1y8bXrHTm5BqtO2v9eTqXo",
+    "7BoC7eEStVxZSBeLtLSoHv",
+    "3loTXGyiVFwxpA40vL8KCj",
+    "7jfgOg18RWa3xk6BLPYYmU",
+    "6S9gXG6Qi9KJkQEdAtcXd6",
+    "2ryzy7LSXUDFg5G05znHsL",
+    "2Npv05ajDEnZ1umAlSEE06",
+    "5uDTOaBVYp18jgdQpHGqbR",
+    "2wVjE1zphtVqitk7LKelKq",
+    "4G5iKn17PpZa9O8pcIpGfI",
+    "5qwR0wO4SgTyg70ob5Gb3I",
+    "3YfmmJkPj0IH58IP1FN8Z0",
+    "7CoEOvI85tbkhdgJRd8XfC",
+    "5xQAruUxSH7IAqXUdFbslh",
+    "3AqAzRNJL6smOAhfaL9UNG",
+    "7Mgm9v9eYxrKZKR5S0AV5W",
+    "6cOK002CYxltpyrUaxu12V",
+    "6bJHDnYgkIjmg8xao0aJbB",
+    "51wHM2Xc0m8BtD3OTifjxZ",
+    "6YzvWpNuH9s3pwj2obESJn",
+    "3rDeAVs3ZJP8F5g7JACfAn"
+  ],
+  "tracks": [
+    {
+      "id": "1b2jcwnf3JwuyWiG3xTPsp",
+      "name": "Harmony of Stars",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2023-10-18",
+      "album_name": "1st Single Album 'Harmony from Discord'"
+    },
+    {
+      "id": "2kTKlEtnGx5z8oi4O06yqC",
+      "name": "Discord",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2023-10-18",
+      "album_name": "1st Single Album 'Harmony from Discord'"
+    },
+    {
+      "id": "495QLv4XTKlMgcfKXmyuwZ",
+      "name": "Secret Diary",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2023-10-18",
+      "album_name": "1st Single Album 'Harmony from Discord'"
+    },
+    {
+      "id": "39gaUtq2z4ejJbno7tWHbL",
+      "name": "T.B.H",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "0VfOZBCILsIrkJPzw3WdvA",
+      "name": "SODA",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "5QWkggSHOjxnutRfWyDpSB",
+      "name": "Free-Dumb",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "3wfx8yT3cr1gfD1HZp026n",
+      "name": "G9JB",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "3FoJ70aZmejxNw4rJQSmgo",
+      "name": "Ferris Wheel",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "6K8D5xmpPbk0ql18p9E2GV",
+      "name": "Make Our Highlight",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "7oubiaqVBOGd91g7Qlx8jv",
+      "name": "Manito",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-04-01",
+      "album_name": "1st Mini Album 'MANITO'"
+    },
+    {
+      "id": "4eF3keUr7n9TXSl4NaZQOS",
+      "name": "FAKE IDOL",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-02",
+      "album_name": "FAKE IDOL"
+    },
+    {
+      "id": "1fVhacnwF0vfWinKZ7UvGY",
+      "name": "INTRO",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "1lTBkwEm0wim9RsMXqtqWy",
+      "name": "My Name is Malguem",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "0u4W0lOcG2s68uPVxdTBGA",
+      "name": "Let’s Love",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "1y8bXrHTm5BqtO2v9eTqXo",
+      "name": "run! run! run!",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "7BoC7eEStVxZSBeLtLSoHv",
+      "name": "Goodbye My Sadness",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "3loTXGyiVFwxpA40vL8KCj",
+      "name": "REBOUND",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "7jfgOg18RWa3xk6BLPYYmU",
+      "name": "OUTRO",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2024-09-23",
+      "album_name": "2nd Mini Album 'Algorithm's Blossom'"
+    },
+    {
+      "id": "6S9gXG6Qi9KJkQEdAtcXd6",
+      "name": "Youth Promise (청춘서약)",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-02-28",
+      "album_name": "Youth Promise (청춘서약)"
+    },
+    {
+      "id": "2ryzy7LSXUDFg5G05znHsL",
+      "name": "Dear",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "2Npv05ajDEnZ1umAlSEE06",
+      "name": "Be Happy",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "5uDTOaBVYp18jgdQpHGqbR",
+      "name": "#QWER",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "2wVjE1zphtVqitk7LKelKq",
+      "name": "OVERDRIVE",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "4G5iKn17PpZa9O8pcIpGfI",
+      "name": "D-Day",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "5qwR0wO4SgTyg70ob5Gb3I",
+      "name": "Yours Sincerely",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-06-09",
+      "album_name": "3rd Mini Album 'In a million noises, I'll be your harmony'"
+    },
+    {
+      "id": "3YfmmJkPj0IH58IP1FN8Z0",
+      "name": "Blue Whale",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2025-10-06",
+      "album_name": "Special Single 'Blue Whale'"
+    },
+    {
+      "id": "7CoEOvI85tbkhdgJRd8XfC",
+      "name": "CEREMONY",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-04-27",
+      "album_name": "4th Mini Album 'CEREMONY'"
+    },
+    {
+      "id": "5xQAruUxSH7IAqXUdFbslh",
+      "name": "BAD HABIT",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-04-27",
+      "album_name": "4th Mini Album 'CEREMONY'"
+    },
+    {
+      "id": "3AqAzRNJL6smOAhfaL9UNG",
+      "name": "BANI BANI",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-04-27",
+      "album_name": "4th Mini Album 'CEREMONY'"
+    },
+    {
+      "id": "7Mgm9v9eYxrKZKR5S0AV5W",
+      "name": "Our Voyage",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-04-27",
+      "album_name": "4th Mini Album 'CEREMONY'"
+    },
+    {
+      "id": "6cOK002CYxltpyrUaxu12V",
+      "name": "PIONEER",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-04-27",
+      "album_name": "4th Mini Album 'CEREMONY'"
+    },
+    {
+      "id": "6bJHDnYgkIjmg8xao0aJbB",
+      "name": "SHOW DOWN",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-07-08",
+      "album_name": "SHOW DOWN"
+    },
+    {
+      "id": "51wHM2Xc0m8BtD3OTifjxZ",
+      "name": "To Be Continued",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-07-29",
+      "album_name": "To Be Continued"
+    },
+    {
+      "id": "6YzvWpNuH9s3pwj2obESJn",
+      "name": "Dreamer",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-09-21",
+      "album_name": "Special Single 'Dreamer & Picaresque'"
+    },
+    {
+      "id": "3rDeAVs3ZJP8F5g7JACfAn",
+      "name": "Picaresque",
+      "artists": [
+        "QWER"
+      ],
+      "release_date": "2026-09-21",
+      "album_name": "Special Single 'Dreamer & Picaresque'"
+    }
+  ],
+  "last_synced": "2026-12-25 19:36"
+}
