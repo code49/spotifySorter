@@ -487,25 +487,18 @@ def delete_created_playlists(sp, created_playlists):
     print("Deletion of existing sub-playlists complete.\n")
 
 def perform_complete_resort(sp, playlist_id, playlist_name, tracks, args_query=None):
-    """Executes a complete re-sort of a playlist:
-    1. Deletes existing sub-playlists from Spotify (if state exists).
-    2. Runs AI sorting on all tracks without existing category constraints.
-    3. Displays proposed playlists.
-    4. Creates new sub-playlists on Spotify upon user confirmation.
+    """Executes a complete re-sort of a playlist safely:
+    1. Runs AI sorting on all tracks without existing category constraints.
+    2. Displays proposed playlists for review.
+    3. Upon confirmation, creates new sub-playlists on Spotify first.
+    4. Deletes old sub-playlists only after new playlists succeed.
     5. Saves updated state and offers git commit/push.
     """
     state = load_sorting_state(playlist_id)
-    if state and state.get("created_playlists"):
-        existing_sub_pls = state.get("created_playlists", [])
+    existing_sub_pls = state.get("created_playlists", []) if state else []
+    if existing_sub_pls:
         print(f"\nFound {len(existing_sub_pls)} existing sub-playlist(s) for '{playlist_name}' in state.")
-        confirm = input(f"Are you sure you want to delete these {len(existing_sub_pls)} sub-playlist(s) on Spotify and re-sort from scratch? (y/n): ").strip().lower()
-        if confirm != 'y':
-            print("Complete re-sort cancelled.")
-            return False
-            
-        delete_created_playlists(sp, existing_sub_pls)
-        # Reset created playlists in state
-        save_sorting_state(playlist_id, playlist_name, [])
+        print("Existing sub-playlists will remain intact until new playlists are confirmed and created.")
 
     # Prompt for query instruction if not provided or set to 'force'
     query_instruction = args_query
@@ -518,30 +511,36 @@ def perform_complete_resort(sp, playlist_id, playlist_name, tracks, args_query=N
 
     raw_ai_output = query_ai_for_sorting(tracks, query_instruction, existing_playlists=None)
     if not raw_ai_output:
-        print("Sorting failed: Could not get a response from Antigravity CLI.")
+        print("Sorting failed: Could not get a response from Antigravity CLI. Existing playlists were not modified.")
         return False
 
     proposed_playlists = parse_proposed_playlists(raw_ai_output, tracks)
     if not proposed_playlists:
-        print("Sorting failed: Could not parse playlists from AI response.")
+        print("Sorting failed: Could not parse playlists from AI response. Existing playlists were not modified.")
         return False
 
     display_proposed_playlists(proposed_playlists)
 
-    confirm = input("\nDo you want to create these new playlists on your Spotify account? (y/n): ").strip().lower()
+    if existing_sub_pls:
+        prompt_msg = f"\nCreate these new playlists and delete the {len(existing_sub_pls)} existing sub-playlist(s) on Spotify? (y/n): "
+    else:
+        prompt_msg = "\nDo you want to create these new playlists on your Spotify account? (y/n): "
+
+    confirm = input(prompt_msg).strip().lower()
     if confirm == 'y':
         created_playlists = create_spotify_playlists(sp, proposed_playlists)
         if created_playlists:
+            if existing_sub_pls:
+                delete_created_playlists(sp, existing_sub_pls)
             save_sorting_state(playlist_id, playlist_name, created_playlists)
             print("\nComplete re-sort completed successfully!")
             prompt_git_commit_and_push(playlist_id, playlist_name)
             return True
         else:
-            print("Failed to create new playlists on Spotify.")
+            print("Failed to create new playlists on Spotify. Existing playlists and state were not modified.")
             return False
     else:
-        print("\nPlaylist creation cancelled.")
-        prompt_git_commit_and_push(playlist_id, playlist_name)
+        print("\nComplete re-sort cancelled. Existing playlists and state were not modified.")
         return False
 
 def list_previously_sorted_playlists():

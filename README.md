@@ -111,7 +111,16 @@ To purge existing sub-playlists from Spotify and re-sort all tracks from scratch
 python spotify_sorter.py https://open.spotify.com/playlist/YOUR_PLAYLIST_ID_HERE --resort
 ```
 This will:
-1. Prompt to confirm deleting the previously created sub-playlists on Spotify.
-2. Re-scan the source playlist for all current tracks.
-3. Query AI for a fresh sorting breakdown with updated names, descriptions, and song assignments.
-4. Create the new sub-playlists and update your local state.
+1. Re-scan the source playlist for all current tracks.
+2. Query AI for a fresh sorting breakdown with updated names, descriptions, and song assignments.
+3. Display the proposed sub-playlists and prompt for confirmation.
+4. Create the new sub-playlists on Spotify, then delete the previously created sub-playlists and update your local state.
+
+---
+
+## Running Tests
+
+Run the unit test suite inside the Nix shell (or activated virtual environment):
+```bash
+nix-shell --run "python -m unittest discover -v"
+```
