@@ -12,6 +12,7 @@ It supports full, initial sorting as well as smart **incremental syncs**—allow
 - **AI-Powered Categorization**: Leverages the Antigravity CLI (`agy`) to analyze track metadata and logically group them by genre, vibe, or energy.
 - **Custom Sort Queries**: Direct the AI's sorting criteria using customized rules (e.g., `group by decade` or `separate into chill pop, acoustic, and high-energy rock`).
 - **Stateful Incremental Syncing**: Saves sorting state files in a local `states/` directory (tracked under Git). Subsequent runs identify additions or removals on the source playlist, letting you incrementally update your sorted sub-playlists on Spotify.
+- **Complete Playlist Re-sorting**: Allows you to perform a full re-sort from scratch—automatically deleting existing sub-playlists on Spotify, re-scanning the unsorted playlist, obtaining fresh AI grouping proposals, and creating updated sub-playlists with new descriptions, titles, and track assignments.
 - **Out-of-Sync Verification**: Automatically detects if you've made manual modifications to target playlists directly on Spotify. Offers choices to either revert Spotify to match your local state or update your local state to adopt your Spotify changes.
 - **Timestamps**: Programmatically maintains a `(Last sorted: YYYY-MM-DD HH:MM)` tag at the end of every sub-playlist's description, keeping you informed of when edits occurred.
 - **NixOS Dev Support**: Native, reproducible development environment via `shell.nix`.
@@ -70,7 +71,7 @@ Simply run the script without any playlist arguments to bring up the interactive
 python spotify_sorter.py
 ```
 This displays a menu allowing you to:
-1. **Re-scan & sync** a previously-sorted playlist (loaded dynamically from your local `states/` files).
+1. **Manage / Re-sort** previously-sorted playlists: Choose between **Incremental sync** or **Complete re-sort**.
 2. **Load from cache** (using details from the last fetched playlist).
 3. **Sort a new playlist** by inputting a Spotify URL, URI, or ID.
 
@@ -103,3 +104,14 @@ If you add or delete tracks in your source playlist over time, re-run with the p
 1. **Cleanups**: Removing any tracks on Spotify that were deleted from the source playlist.
 2. **Incremental Sorting**: Sending *only* the new tracks to `agy` along with a list of your existing categories to place them.
 3. **Sync Reconciliation**: Prompting you to revert or accept changes if the sorted playlists on Spotify were edited manually.
+
+#### Step 4: Completely Re-sort a Playlist
+To purge existing sub-playlists from Spotify and re-sort all tracks from scratch:
+```bash
+python spotify_sorter.py https://open.spotify.com/playlist/YOUR_PLAYLIST_ID_HERE --resort
+```
+This will:
+1. Prompt to confirm deleting the previously created sub-playlists on Spotify.
+2. Re-scan the source playlist for all current tracks.
+3. Query AI for a fresh sorting breakdown with updated names, descriptions, and song assignments.
+4. Create the new sub-playlists and update your local state.

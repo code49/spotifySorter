@@ -468,6 +468,82 @@ def create_spotify_playlists(sp, proposed_playlists):
             
     return created_playlists_state
 
+def delete_created_playlists(sp, created_playlists):
+    """Deletes/unfollows existing sub-playlists on Spotify."""
+    if not created_playlists:
+        return
+    print(f"\nDeleting {len(created_playlists)} existing sub-playlist(s) from Spotify...")
+    for pl in created_playlists:
+        pl_id = pl.get("id")
+        pl_name = pl.get("name", "unknown")
+        if not pl_id:
+            continue
+        try:
+            print(f"  - Deleting/unfollowing '{pl_name}' ({pl_id})...")
+            sp._delete(f"playlists/{pl_id}/followers")
+            print(f"    Successfully deleted '{pl_name}'.")
+        except Exception as e:
+            print(f"    Warning: Could not delete playlist '{pl_name}' ({pl_id}): {e}")
+    print("Deletion of existing sub-playlists complete.\n")
+
+def perform_complete_resort(sp, playlist_id, playlist_name, tracks, args_query=None):
+    """Executes a complete re-sort of a playlist:
+    1. Deletes existing sub-playlists from Spotify (if state exists).
+    2. Runs AI sorting on all tracks without existing category constraints.
+    3. Displays proposed playlists.
+    4. Creates new sub-playlists on Spotify upon user confirmation.
+    5. Saves updated state and offers git commit/push.
+    """
+    state = load_sorting_state(playlist_id)
+    if state and state.get("created_playlists"):
+        existing_sub_pls = state.get("created_playlists", [])
+        print(f"\nFound {len(existing_sub_pls)} existing sub-playlist(s) for '{playlist_name}' in state.")
+        confirm = input(f"Are you sure you want to delete these {len(existing_sub_pls)} sub-playlist(s) on Spotify and re-sort from scratch? (y/n): ").strip().lower()
+        if confirm != 'y':
+            print("Complete re-sort cancelled.")
+            return False
+            
+        delete_created_playlists(sp, existing_sub_pls)
+        # Reset created playlists in state
+        save_sorting_state(playlist_id, playlist_name, [])
+
+    # Prompt for query instruction if not provided or set to 'force'
+    query_instruction = args_query
+    if query_instruction is None or query_instruction == "force":
+        query_instruction = input(
+            "Enter sorting instructions (e.g. 'by decade', 'energetic/chill', or press Enter to let AI decide): "
+        ).strip()
+        if not query_instruction:
+            query_instruction = None
+
+    raw_ai_output = query_ai_for_sorting(tracks, query_instruction, existing_playlists=None)
+    if not raw_ai_output:
+        print("Sorting failed: Could not get a response from Antigravity CLI.")
+        return False
+
+    proposed_playlists = parse_proposed_playlists(raw_ai_output, tracks)
+    if not proposed_playlists:
+        print("Sorting failed: Could not parse playlists from AI response.")
+        return False
+
+    display_proposed_playlists(proposed_playlists)
+
+    confirm = input("\nDo you want to create these new playlists on your Spotify account? (y/n): ").strip().lower()
+    if confirm == 'y':
+        created_playlists = create_spotify_playlists(sp, proposed_playlists)
+        if created_playlists:
+            save_sorting_state(playlist_id, playlist_name, created_playlists)
+            print("\nComplete re-sort completed successfully!")
+            prompt_git_commit_and_push(playlist_id, playlist_name)
+            return True
+        else:
+            print("Failed to create new playlists on Spotify.")
+            return False
+    else:
+        print("\nPlaylist creation cancelled.")
+        prompt_git_commit_and_push(playlist_id, playlist_name)
+        return False
+
 def list_previously_sorted_playlists():
     """Reads all sorting state files and returns a list of dictionaries with info."""
     if not os.path.exists(STATES_DIR):
@@ -522,11 +598,18 @@ def main():
         help="Trigger the AI sorting process"
     )
     parser.add_argument(
+        "--resort", "--re-sort",
+        action="store_true",
+        dest="resort",
+        help="Completely re-sort a playlist: delete existing sub-playlists on Spotify, re-scan unsorted playlist, re-sort songs with AI, and create new playlists."
+    )
+    parser.add_argument(
         "--query",
         help="Provide specific instructions for AI sorting (e.g., 'group by decade', 'acoustic vs electronic'). Use 'force' to reset existing sort state."
     )
     args = parser.parse_args()
     
+    is_resort_requested = args.resort or (args.query == "force")
     tracks = []
     playlist_name = "Cached Playlist"
     playlist_id = None
@@ -554,7 +637,7 @@ def main():
                     "type": "sorted",
                     "id": pl["id"],
                     "name": pl["name"],
-                    "display": f"Re-scan & sync: '{pl['name']}' ({pl['id']}) - {pl['sub_playlists_count']} sub-playlists"
+                    "display": f"Manage/re-sort: '{pl['name']}' ({pl['id']}) - {pl['sub_playlists_count']} sub-playlists"
                 })
         
         # 2. Cached playlist option
@@ -599,7 +682,20 @@ def main():
             if selected_opt["type"] == "sorted":
                 playlist_id = selected_opt["id"]
                 playlist_name = selected_opt["name"]
-                print(f"\nRe-scanning playlist: '{playlist_name}'...")
+                print(f"\nSelected Playlist: '{playlist_name}' ({playlist_id})")
+                print("Select action:")
+                print("  [1] Re-scan & incremental sync (sync additions/deletions)")
+                print("  [2] Complete re-sort (delete existing sub-playlists, re-scan unsorted source, re-sort songs)")
+                print("  [3] Cancel")
+                action_choice = input("Select an option (1-3): ").strip()
+                if action_choice == '2':
+                    is_resort_requested = True
+                    print(f"\nPreparing complete re-sort for playlist: '{playlist_name}'...")
+                elif action_choice == '3':
+                    print("Exiting.")
+                    sys.exit(0)
+                else:
+                    print(f"\nRe-scanning playlist: '{playlist_name}'...")
             elif selected_opt["type"] == "cache":
                 playlist_id = selected_opt["id"]
                 playlist_name = selected_opt["name"]
@@ -618,6 +714,9 @@ def main():
             print("\nExiting.")
             sys.exit(0)
             
+    if is_resort_requested:
+        use_cache = False
+
     if use_cache:
         try:
             with open(args.output, "r", encoding="utf-8") as f:
@@ -681,6 +780,13 @@ def main():
             print(f"Saved track details to: {args.output}")
         except Exception as e:
             print(f"Failed to save output cache: {e}")
+
+    # Check if a complete re-sort was requested directly or via menu
+    if is_resort_requested:
+        if 'sp' not in locals():
+            sp = get_spotify_client()
+        perform_complete_resort(sp, playlist_id, playlist_name, tracks, args.query)
+        sys.exit(0)
 
     # Load existing sorting state
     state = load_sorting_state(playlist_id)
@@ -774,7 +880,10 @@ def main():
             print("\nAll tracks are up to date and correctly sorted.")
             choice = input("Would you like to force a complete re-sort? (y/n): ").strip().lower()
             if choice == 'y':
-                state = None
+                if 'sp' not in locals():
+                    sp = get_spotify_client()
+                perform_complete_resort(sp, playlist_id, playlist_name, tracks, args.query)
+                sys.exit(0)
             else:
                 prompt_git_commit_and_push(playlist_id, playlist_name)
                 print("Exiting.")
