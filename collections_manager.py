@@ -156,7 +156,7 @@ def list_collections():
 def fetch_artist_info(sp, artist_id):
     """Fetches basic artist metadata (id, name) from Spotify."""
     artist = sp._get(f"artists/{artist_id}")
-    return {"id": artist["id"], "name": artist["name"]}
+    return {"id": artist["id"], "name": artist.get("name", "").strip()}
 
 
 def search_artists(sp, query, limit=5):
@@ -166,7 +166,7 @@ def search_artists(sp, query, limit=5):
     return [
         {
             "id": a["id"],
-            "name": a["name"],
+            "name": a.get("name", "").strip(),
             "url": a.get("external_urls", {}).get("spotify", f"https://open.spotify.com/artist/{a['id']}"),
         }
         for a in items
@@ -284,7 +284,7 @@ def fetch_album_tracks(sp, album, album_cache=None):
         for item in results.get("items", []):
             if not item or item.get("is_local") or not item.get("id"):
                 continue
-            artists = [a["name"] for a in item.get("artists", [])]
+            artists = [a["name"].strip() for a in item.get("artists", []) if a.get("name")]
             artist_ids = [a["id"] for a in item.get("artists", []) if a.get("id")]
             tracks.append({
                 "id": item["id"],

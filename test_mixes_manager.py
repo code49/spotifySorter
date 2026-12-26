@@ -50,6 +50,11 @@ class TestMixPersistenceAndMerging(unittest.TestCase):
     def tearDown(self):
         self.tmpdir_obj.cleanup()
 
+    def test_default_mix_name_strips_whitespace_and_joins_with_dashes(self):
+        self.assertEqual(mm.default_mix_name(["jn", "sh", "mz"]), "jn-sh-mz")
+        self.assertEqual(mm.default_mix_name([" blah ", " bleh", "  "]), "blah-bleh")
+        self.assertEqual(mm.default_mix_name([]), "mix")
+
     def test_save_load_list_mixes(self):
         with patch.object(mm, "MIXES_DIR", self.mixes_dir):
             cfg = {"slug": "indie-dream", "name": "indie dream", "source_collections": ["jn", "sh"]}

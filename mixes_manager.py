@@ -9,6 +9,12 @@ import collections_manager as cm
 MIXES_DIR = "mixes"
 
 
+def default_mix_name(source_slugs):
+    """Builds a clean lowercase dash-joined default mix name from source collection slugs."""
+    cleaned = [cm.slugify_name(s) for s in source_slugs if s and str(s).strip()]
+    return "-".join(cleaned) or "mix"
+
+
 def load_mix(slug):
     """Loads a mix config JSON file by slug if it exists."""
     if not slug:
@@ -206,6 +212,9 @@ def display_mix_preview(config, merged_tracks, source_counts, missing_slugs):
         print(f"    - {slug}: {cnt} track(s)")
     if missing_slugs:
         print(f"  Warning - missing collection config(s): {', '.join(missing_slugs)}")
+    empty_slugs = [slug for slug, cnt in source_counts.items() if cnt == 0]
+    if empty_slugs:
+        print(f"  Warning - unsynced (0-track) collection(s): {', '.join(empty_slugs)}")
 
     if merged_tracks:
         print("\nTrack Order Preview (first 15):")
@@ -228,11 +237,34 @@ def sync_mix(
     dry_run=False,
 ):
     """Merges source collections and creates or updates the combined Spotify mix playlist."""
+    source_slugs = config.get("source_collections", [])
     merged_tracks, source_counts, missing_slugs = merge_collection_tracks(
-        config.get("source_collections", []),
+        source_slugs,
         order_mode=config.get("order_mode", "interleaved"),
         ignored_track_ids=config.get("ignored_track_ids", []),
     )
+
+    empty_slugs = [slug for slug, cnt in source_counts.items() if cnt == 0]
+    if empty_slugs and not dry_run:
+        print(f"\nDetected {len(empty_slugs)} unsynced source collection(s): {', '.join(empty_slugs)}")
+        auto_sync = input("Sync these unsynced source collection(s) first? (y/n) [y]: ").strip().lower()
+        if auto_sync != "n":
+            for eslug in empty_slugs:
+                ecol = cm.load_collection(eslug)
+                if ecol:
+                    cm.sync_collection(
+                        sp,
+                        ecol,
+                        replace_playlist_tracks_fn=replace_playlist_tracks_fn,
+                        add_playlist_items_fn=add_playlist_items_fn,
+                        git_prompt_fn=git_prompt_fn,
+                        dry_run=False,
+                    )
+            merged_tracks, source_counts, missing_slugs = merge_collection_tracks(
+                source_slugs,
+                order_mode=config.get("order_mode", "interleaved"),
+                ignored_track_ids=config.get("ignored_track_ids", []),
+            )
 
     display_mix_preview(config, merged_tracks, source_counts, missing_slugs)
 
@@ -409,11 +441,6 @@ def create_mix_interactive(
     print("\n" + "=" * 50)
     print("              CREATE NEW MIX")
     print("=" * 50)
-    name = input("Enter mix playlist name (e.g. 'indie-dream'): ").strip()
-    if not name:
-        print("Error: Mix name cannot be empty.")
-        return None
-    slug = cm.slugify_name(name)
 
     print("\nAvailable Collections:")
     for idx, col in enumerate(saved_cols, 1):
@@ -435,6 +462,10 @@ def create_mix_interactive(
     if not source_slugs:
         print("Error: Select at least one collection.")
         return None
+
+    suggested_name = default_mix_name(source_slugs)
+    name = input(f"\nEnter mix playlist name [{suggested_name}]: ").strip() or suggested_name
+    slug = cm.slugify_name(name)
 
     print("\nSelect track ordering mode:")
     print("  [1] Interleaved (alternates tracks across collections) [default]")
