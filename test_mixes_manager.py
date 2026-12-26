@@ -53,6 +53,10 @@ class TestMixPersistenceAndMerging(unittest.TestCase):
     def test_default_mix_name_strips_whitespace_and_joins_with_dashes(self):
         self.assertEqual(mm.default_mix_name(["jn", "sh", "mz"]), "jn-sh-mz")
         self.assertEqual(mm.default_mix_name([" blah ", " bleh", "  "]), "blah-bleh")
+        self.assertEqual(
+            mm.default_mix_name(["jn", "sh"], inline_artists=[{"name": "MIZUKI", "short_name": "mz"}]),
+            "jn-sh-mz",
+        )
         self.assertEqual(mm.default_mix_name([]), "mix")
 
     def test_save_load_list_mixes(self):
@@ -134,6 +138,36 @@ class TestMixPersistenceAndMerging(unittest.TestCase):
         with patch.object(cm, "COLLECTIONS_DIR", self.cols_dir):
             ok = mm.sync_mix(sp, cfg, MagicMock(), MagicMock())
         self.assertFalse(ok)
+
+    @patch("builtins.input", return_value="y")
+    @patch("mixes_manager.fetch_inline_artist_tracks")
+    def test_sync_mix_combines_collections_and_inline_artists(self, mock_inline, mock_input):
+        mock_inline.return_value = [
+            {"id": "t_mz_1", "name": "Stay The Night", "artists": ["MIZUKI"], "release_date": "2024-05-01", "album_name": "Stay The Night"},
+        ]
+        sp = MagicMock()
+        sp._post.return_value = {
+            "id": "pl_jn_sh_mz",
+            "external_urls": {"spotify": "https://open.spotify.com/playlist/pl_jn_sh_mz"},
+        }
+        add_fn = MagicMock()
+        cfg = {
+            "slug": "jn-sh-mz",
+            "name": "jn-sh-mz",
+            "target_playlist_id": None,
+            "source_collections": ["jn", "sh"],
+            "inline_artists": [{"id": "a_mz", "name": "MIZUKI", "short_name": "mz"}],
+            "order_mode": "interleaved",
+            "rules": {"include_appears_on": True, "use_ai_variant_filter": False},
+        }
+        with patch.object(cm, "COLLECTIONS_DIR", self.cols_dir), patch.object(mm, "MIXES_DIR", self.mixes_dir):
+            ok = mm.sync_mix(sp, cfg, MagicMock(), add_fn)
+        self.assertTrue(ok)
+        self.assertEqual(cfg["target_playlist_id"], "pl_jn_sh_mz")
+        self.assertIn("t_mz_1", cfg["track_ids"])
+        # Interleaved: jn_1, sh_1, mz_1, jn_2, sh_2, shared
+        self.assertEqual(cfg["track_ids"][:3], ["t_jn_1", "t_sh_1", "t_mz_1"])
+        self.assertIn("combines: jn, sh, mz", sp._post.call_args.kwargs["payload"]["description"])
 
 
 if __name__ == "__main__":

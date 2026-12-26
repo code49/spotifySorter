@@ -692,11 +692,15 @@ def run_mixes_menu(sp, dry_run=False):
     options = []
     for mix in saved:
         src_count = len(mix.get("source_collections", []))
+        inline_count = len(mix.get("inline_artists", []))
         track_count = len(mix.get("track_ids", []))
+        src_desc = f"{src_count} collection(s)"
+        if inline_count:
+            src_desc += f", {inline_count} inline artist(s)"
         options.append({
             "type": "manage",
             "config": mix,
-            "display": f"Manage mix: '{mix['name']}' ({src_count} collection(s), {track_count} tracks)",
+            "display": f"Manage mix: '{mix['name']}' ({src_desc}, {track_count} tracks)",
         })
 
     options.append({

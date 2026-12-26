@@ -4,10 +4,20 @@
   "target_playlist_id": null,
   "source_collections": [
     "jn",
-    "sh",
-    "mz"
+    "sh"
+  ],
+  "inline_artists": [
+    {
+      "id": null,
+      "name": "MIZUKI",
+      "short_name": "mz"
+    }
   ],
   "order_mode": "interleaved",
+  "rules": {
+    "include_appears_on": true,
+    "use_ai_variant_filter": true
+  },
   "ignored_track_ids": [],
   "ignored_tracks": [],
   "track_ids": [],
