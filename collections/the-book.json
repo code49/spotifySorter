@@ -3,7 +3,7 @@
   "name": "the book",
   "collection_type": "media",
   "media_query": "YOASOBI THE BOOK",
-  "target_playlist_id": null,
+  "target_playlist_id": "4BGeVA6Ah9TwLqoKB1Apav",
   "albums": [
     {
       "id": "1xhO0GSoezdPJcSuNe1ySv",
@@ -40,7 +40,360 @@
   "ignored_tracks": [],
   "ignored_album_ids": [],
   "pinned_track_ids": [],
-  "track_ids": [],
-  "tracks": [],
-  "last_synced": null
+  "track_ids": [
+    "465JzFiajJO59sUrDFsxdC",
+    "08YwAPnX8sygJUXG9rvhDv",
+    "5ptl2PXkiSth54HCuGO7vN",
+    "398dL22bDbKbAmiOnPaq7o",
+    "1zd35Y44Blc1CwwVbW3Qnk",
+    "5D9MPWdY2hjSeTIGE5n5kv",
+    "6MCjmGYlw6mQVWRFVgBRvB",
+    "24SMQ3rO4edaTk9ySaMTqI",
+    "2F9iSs6DypVQu26t5uaeFM",
+    "0dSPApaBoWn6SA4GKWq9QK",
+    "7zUgvDcQgn1TPEQHOsQo6y",
+    "5MUb136to9lnJLfIy5FZKI",
+    "2vjY3jGKElvqXoaGNEuYef",
+    "5WYTSyhKonzQZ3hu14LNr6",
+    "0EzChFKeHX8U5jxerTIBLh",
+    "0YTM7bCx451c6LQbkddy4Q",
+    "1VoTe7qVyqyMNLgZpQeugO",
+    "7Fe2z1doVotACIjPuO0wQI",
+    "08c3tqCZN3PQcLA5VNkXt9",
+    "1hAloWiinXLPQUJxrJReb1",
+    "62q2gPY4OnQCGnw7T4JWg1",
+    "5stUI9U3VGp2j4sbqJEiVI",
+    "5m2m2FUgFbIGQkl9sEoBi4",
+    "6VpeCZDyuFJD3HW5bwEc8Z",
+    "6opptJmdOo9CLXs2zEaPK6",
+    "35xfPPSPHG42a8MSoHBymZ",
+    "582epFEaznKZ7oru9UwfPz",
+    "542yNA3qqRGoy9tZExXUgu",
+    "2ttGkjkGwazKjDqjYholti",
+    "1douWS9eNpp1Mi93zvuEOR",
+    "4Vv69hqzDLWl5RDIfnqsUb",
+    "3cHIeZTJe2QSvypOSDZsom",
+    "5go4ivfbVkTXig50OVJrQM",
+    "4MwBh6LPH5Xhi6wKInwOIT",
+    "1wqT6wA3RRyo0DVajcpy7F"
+  ],
+  "tracks": [
+    {
+      "id": "465JzFiajJO59sUrDFsxdC",
+      "name": "アンコール",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "08YwAPnX8sygJUXG9rvhDv",
+      "name": "ハルジオン",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "5ptl2PXkiSth54HCuGO7vN",
+      "name": "あの夢をなぞって",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "398dL22bDbKbAmiOnPaq7o",
+      "name": "たぶん",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "1zd35Y44Blc1CwwVbW3Qnk",
+      "name": "群青",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "5D9MPWdY2hjSeTIGE5n5kv",
+      "name": "ハルカ",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "6MCjmGYlw6mQVWRFVgBRvB",
+      "name": "夜に駆ける",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-01-06",
+      "album_name": "THE BOOK"
+    },
+    {
+      "id": "24SMQ3rO4edaTk9ySaMTqI",
+      "name": "ツバメ (feat. ミドリーズ)",
+      "artists": [
+        "YOASOBI",
+        "ミドリーズ"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "2F9iSs6DypVQu26t5uaeFM",
+      "name": "三原色",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "0dSPApaBoWn6SA4GKWq9QK",
+      "name": "Romance",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "7zUgvDcQgn1TPEQHOsQo6y",
+      "name": "もう少しだけ",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "5MUb136to9lnJLfIy5FZKI",
+      "name": "優しい彗星",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "2vjY3jGKElvqXoaGNEuYef",
+      "name": "怪物",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "5WYTSyhKonzQZ3hu14LNr6",
+      "name": "もしも命が描けたら",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "0EzChFKeHX8U5jxerTIBLh",
+      "name": "ラブレター",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2021-12-01",
+      "album_name": "THE BOOK 2"
+    },
+    {
+      "id": "0YTM7bCx451c6LQbkddy4Q",
+      "name": "勇者",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "1VoTe7qVyqyMNLgZpQeugO",
+      "name": "祝福",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "7Fe2z1doVotACIjPuO0wQI",
+      "name": "海のまにまに",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "08c3tqCZN3PQcLA5VNkXt9",
+      "name": "ミスター",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "1hAloWiinXLPQUJxrJReb1",
+      "name": "アイドル",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "62q2gPY4OnQCGnw7T4JWg1",
+      "name": "セブンティーン",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "5stUI9U3VGp2j4sbqJEiVI",
+      "name": "アドベンチャー",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "5m2m2FUgFbIGQkl9sEoBi4",
+      "name": "好きだ",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2023-10-04",
+      "album_name": "THE BOOK 3"
+    },
+    {
+      "id": "6VpeCZDyuFJD3HW5bwEc8Z",
+      "name": "オリオン",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "6opptJmdOo9CLXs2zEaPK6",
+      "name": "アドレナ",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "35xfPPSPHG42a8MSoHBymZ",
+      "name": "UNDEAD",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "582epFEaznKZ7oru9UwfPz",
+      "name": "PLAYERS",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "542yNA3qqRGoy9tZExXUgu",
+      "name": "モノトーン",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "2ttGkjkGwazKjDqjYholti",
+      "name": "BABY",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "1douWS9eNpp1Mi93zvuEOR",
+      "name": "Watch me!",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "4Vv69hqzDLWl5RDIfnqsUb",
+      "name": "Biri-Biri",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "3cHIeZTJe2QSvypOSDZsom",
+      "name": "New me",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "5go4ivfbVkTXig50OVJrQM",
+      "name": "HEART BEAT",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "4MwBh6LPH5Xhi6wKInwOIT",
+      "name": "舞台に立って",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    },
+    {
+      "id": "1wqT6wA3RRyo0DVajcpy7F",
+      "name": "劇上",
+      "artists": [
+        "YOASOBI"
+      ],
+      "release_date": "2026-06-26",
+      "album_name": "THE BOOK for,"
+    }
+  ],
+  "last_synced": "2026-12-26 19:25"
 }

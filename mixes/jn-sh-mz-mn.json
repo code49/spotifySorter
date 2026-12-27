@@ -1,14 +1,14 @@
 {
   "slug": "jn-sh-mz-mn",
   "name": "jn-sh-mz-mn",
-  "target_playlist_id": null,
+  "target_playlist_id": "513612V1oejl6Ev2GtiJDn",
   "source_collections": [
     "jn",
     "sh"
   ],
   "inline_artists": [
     {
-      "id": null,
+      "id": "5W4qFWZPn8boKQH0z5CpsD",
       "name": "MIZUKI",
       "short_name": "mz"
     },
@@ -25,7 +25,762 @@
   },
   "ignored_track_ids": [],
   "ignored_tracks": [],
-  "track_ids": [],
-  "tracks": [],
-  "last_synced": null
+  "track_ids": [
+    "4e1tzRx6ILKkLYvTQzOg55",
+    "5eXKn1Y3Frk3jzbcjYBli3",
+    "71g8bvTz2ykohsujNp0ihs",
+    "1rs7R7cXBZPninDdsnzpSe",
+    "1PtlEQB07a2O1ZpcTGpGWx",
+    "2muVdjGRyMszfxlEinpddm",
+    "2F0do2ymQ2EVCUbUrRncGL",
+    "16UZu6DcGmq9E06yQYNhMv",
+    "6RmUQLMhSYchblq4hu5YYl",
+    "2225TEd891pc4AcV0HleRz",
+    "0au95t4URYLh8dDQW3dCLc",
+    "48oqDrGcXPzVR8BWqlJ2PD",
+    "1h9bWGOMsk93eongcnuNLr",
+    "33Zm4RgR99HfHEjiRe3l0E",
+    "6tdnfdiRb7myygscpJdVdJ",
+    "3cxzq7jb6QVyXd3lPdPkFt",
+    "6o234fdT6LUyELoBfBOlEv",
+    "4XGTOk7DM7jAnkirTm40ZQ",
+    "3JTqWjz7lBQzw9p16ZIcWM",
+    "3VEev5iGfHrmgix5kT4H3A",
+    "46E8BIFdHDpNQ97R4d9WTS",
+    "4uwk8J8Z4j6uLN9JowAlCc",
+    "5tHBtdIwBIJP9zDZL95PIe",
+    "6xLKdJCqs9FUPvlKPoQttg",
+    "1XCssvk9cFVDEEzyuqWMIu",
+    "5PcoJtgiCPWAToxMwVFfsx",
+    "6gvLaJ7wAIM3E1tKn2ipQM",
+    "6wNQBbFHMNSZysfu6z38ao",
+    "4dSqa6bIg9HDjEq13uyaQA",
+    "7kYftLa0m1I9zccR8tHXMT",
+    "1NDrERNnuxjlERw5n9zcGC",
+    "5LTl0Cjf4qpjVmIc7UWDvp",
+    "5erQ1cs2p9TFfzkA8c8Lpl",
+    "4yjmrwXZEafbVhb79gHv2z",
+    "71T7cvBrFrZ9GHLm4mOVbM",
+    "13IwZUxSyoLDjG5rEnbFzR",
+    "1K80GBBo0Oan7T9g04E0zP",
+    "4K76cE1W5sb7JQxDeCrdVR",
+    "34cJ5hUImL1pYPa4ZPqprI",
+    "7geeur3K1YxlYYZOnAAxkF",
+    "3wvCURwwhXFnDAX9DhGsfC",
+    "2xBCq3G6tgKRpe3pe0fGAn",
+    "1E2B7MD2qDVunAVVrxnhqW",
+    "18MJQTX39wshZWzWzAHRPT",
+    "0VJpC8r35k9VmoeN5f5v4S",
+    "6heVqynQCUlMII13RDghga",
+    "3YxinLbGdSAOU4bHKnRBEW",
+    "1V0hB8onj7Kum1Zd3Ge63A",
+    "1Z4CIlQ7P3b2WmAGBohifw",
+    "13cNauKnDa68mkX4O8Dt4X",
+    "3CYqm5ZhVPnB0r7QBHbwdM",
+    "4PhNwLY8xrHBSdDmewOlvI",
+    "43kderpQUAD6IhZTcGAVZe",
+    "01bmp4gqKT7XseI7HgsbKL",
+    "0wGArU3eW0XO0XTkyyBGQH",
+    "7L4jL0m5fHny32sDAf0Xvg",
+    "2SATltYBghPpVkMvmU9csu",
+    "3ANFKl4IvnxiW5xHsLkdrg",
+    "1jvmS7AU6fj2xG1ooxLo54",
+    "5ZJheSU2MxeYI7Hvdu2YWt",
+    "0BEkIIXIwus59AuUUyTFXc",
+    "7tygzFtkd3tUWr5dPHiTOd",
+    "42uWGXRiKdjgeK13nYCHBk",
+    "4CizWBY00HtwzxuoM7YHdy",
+    "0z6jdNUX9xlEtnPJ6kRPHd",
+    "1NE9xHx0VxXufkiifQp8oQ",
+    "4vQ2GsyzPGLdPsxBuQudCJ",
+    "1cJAcVuz8CU6Gu3kQwZSx8",
+    "4tadJJIpH4c6opdMRmNsgm",
+    "54WjbyNi6M7r1raOPgjGK6",
+    "35CKfHQim5LsoavaWd3KYe",
+    "20n5vcz3jAF9UgCOeXMbDS",
+    "5k0J89eDkrlWirng4PYwJu",
+    "6Z6Bpn0PhiP1hMRNlf2OmH",
+    "4rPs8YAjqViGOFkopIUItq"
+  ],
+  "tracks": [
+    {
+      "id": "4e1tzRx6ILKkLYvTQzOg55",
+      "name": "Ocean",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2023-11-09",
+      "album_name": "Ocean"
+    },
+    {
+      "id": "5eXKn1Y3Frk3jzbcjYBli3",
+      "name": "Simple",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2025-12-03",
+      "album_name": "Simple"
+    },
+    {
+      "id": "71g8bvTz2ykohsujNp0ihs",
+      "name": "Over the Sun",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2020-05-10",
+      "album_name": "Over the Sun"
+    },
+    {
+      "id": "1rs7R7cXBZPninDdsnzpSe",
+      "name": "sage",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2018-05-23",
+      "album_name": "sage"
+    },
+    {
+      "id": "1PtlEQB07a2O1ZpcTGpGWx",
+      "name": "Broken House",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2024-01-26",
+      "album_name": "Broken House"
+    },
+    {
+      "id": "2muVdjGRyMszfxlEinpddm",
+      "name": "Second Guesser",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-02-13",
+      "album_name": "Second Guesser"
+    },
+    {
+      "id": "2F0do2ymQ2EVCUbUrRncGL",
+      "name": "How Far We've Come",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2021-12-10",
+      "album_name": "How Far We've Come"
+    },
+    {
+      "id": "16UZu6DcGmq9E06yQYNhMv",
+      "name": "by(e)",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2018-05-24",
+      "album_name": "by(e)"
+    },
+    {
+      "id": "6RmUQLMhSYchblq4hu5YYl",
+      "name": "TV Families",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-04-04",
+      "album_name": "TV Families"
+    },
+    {
+      "id": "2225TEd891pc4AcV0HleRz",
+      "name": "Bruises",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-03-31",
+      "album_name": "Bruises"
+    },
+    {
+      "id": "0au95t4URYLh8dDQW3dCLc",
+      "name": "BREATHE",
+      "artists": [
+        "MIZUKI",
+        "YAAK"
+      ],
+      "release_date": "2022-05-06",
+      "album_name": "BREATHE"
+    },
+    {
+      "id": "48oqDrGcXPzVR8BWqlJ2PD",
+      "name": "Fire",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2019-06-14",
+      "album_name": "Fire"
+    },
+    {
+      "id": "1h9bWGOMsk93eongcnuNLr",
+      "name": "Flourish",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-06-06",
+      "album_name": "Flourish"
+    },
+    {
+      "id": "33Zm4RgR99HfHEjiRe3l0E",
+      "name": "Only Takes One",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-05-08",
+      "album_name": "Only Takes One"
+    },
+    {
+      "id": "6tdnfdiRb7myygscpJdVdJ",
+      "name": "We're Not Friends",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2022-09-02",
+      "album_name": "We're Not Friends"
+    },
+    {
+      "id": "3cxzq7jb6QVyXd3lPdPkFt",
+      "name": "Happy",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2019-08-02",
+      "album_name": "Round 2"
+    },
+    {
+      "id": "6o234fdT6LUyELoBfBOlEv",
+      "name": "The Train",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-08-01",
+      "album_name": "For What It's Worth"
+    },
+    {
+      "id": "4XGTOk7DM7jAnkirTm40ZQ",
+      "name": "Angel",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-06-24",
+      "album_name": "Angel"
+    },
+    {
+      "id": "3JTqWjz7lBQzw9p16ZIcWM",
+      "name": "I Don't Know Your Name",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2023-04-07",
+      "album_name": "I Don't Know Your Name"
+    },
+    {
+      "id": "3VEev5iGfHrmgix5kT4H3A",
+      "name": "Cruel",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2019-08-02",
+      "album_name": "Round 2"
+    },
+    {
+      "id": "46E8BIFdHDpNQ97R4d9WTS",
+      "name": "Forgetting",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2025-08-01",
+      "album_name": "For What It's Worth"
+    },
+    {
+      "id": "4uwk8J8Z4j6uLN9JowAlCc",
+      "name": "BIG SHOT",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-08-28",
+      "album_name": "BIG SHOT"
+    },
+    {
+      "id": "5tHBtdIwBIJP9zDZL95PIe",
+      "name": "Think It's You",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2024-07-05",
+      "album_name": "Think It's You"
+    },
+    {
+      "id": "6xLKdJCqs9FUPvlKPoQttg",
+      "name": "I Don't Care, Be Lonely",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2019-12-20",
+      "album_name": "Focus"
+    },
+    {
+      "id": "1XCssvk9cFVDEEzyuqWMIu",
+      "name": "FLOOD",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-02-27",
+      "album_name": "FLOOD"
+    },
+    {
+      "id": "5PcoJtgiCPWAToxMwVFfsx",
+      "name": "LIGHTNING",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-10-14",
+      "album_name": "LIGHTNING"
+    },
+    {
+      "id": "6gvLaJ7wAIM3E1tKn2ipQM",
+      "name": "bye, bye",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2024-11-15",
+      "album_name": "bye, bye"
+    },
+    {
+      "id": "6wNQBbFHMNSZysfu6z38ao",
+      "name": "Focus",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2019-12-20",
+      "album_name": "Focus"
+    },
+    {
+      "id": "4dSqa6bIg9HDjEq13uyaQA",
+      "name": "SICK KINDA FEELING",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-05-08",
+      "album_name": "SICK KINDA FEELING"
+    },
+    {
+      "id": "7kYftLa0m1I9zccR8tHXMT",
+      "name": "BITE BACK!",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "1NDrERNnuxjlERw5n9zcGC",
+      "name": "Found You",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-01-24",
+      "album_name": "Found You"
+    },
+    {
+      "id": "5LTl0Cjf4qpjVmIc7UWDvp",
+      "name": "Own Up To It",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-03-13",
+      "album_name": "Hi-Fi"
+    },
+    {
+      "id": "5erQ1cs2p9TFfzkA8c8Lpl",
+      "name": "WEATHER",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-09-11",
+      "album_name": "WEATHER"
+    },
+    {
+      "id": "4yjmrwXZEafbVhb79gHv2z",
+      "name": "MULHOLLAND DR.",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "71T7cvBrFrZ9GHLm4mOVbM",
+      "name": "would you have liked me",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-03-21",
+      "album_name": "would you have liked me"
+    },
+    {
+      "id": "13IwZUxSyoLDjG5rEnbFzR",
+      "name": "Close",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-03-13",
+      "album_name": "Hi-Fi"
+    },
+    {
+      "id": "1K80GBBo0Oan7T9g04E0zP",
+      "name": "LEAVE MY BODY",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-11-13",
+      "album_name": "To Know My Name"
+    },
+    {
+      "id": "4K76cE1W5sb7JQxDeCrdVR",
+      "name": "OVER UNDER",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "34cJ5hUImL1pYPa4ZPqprI",
+      "name": "Stay The Night",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-05-23",
+      "album_name": "Stay The Night"
+    },
+    {
+      "id": "7geeur3K1YxlYYZOnAAxkF",
+      "name": "Get It Now",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-03-13",
+      "album_name": "Hi-Fi"
+    },
+    {
+      "id": "3wvCURwwhXFnDAX9DhGsfC",
+      "name": "SAY IT PRETTY",
+      "artists": [
+        "Jeena"
+      ],
+      "release_date": "2026-11-13",
+      "album_name": "To Know My Name"
+    },
+    {
+      "id": "2xBCq3G6tgKRpe3pe0fGAn",
+      "name": "EVERYDAY",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "1E2B7MD2qDVunAVVrxnhqW",
+      "name": "One More Time",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-07-25",
+      "album_name": "One More Time"
+    },
+    {
+      "id": "18MJQTX39wshZWzWzAHRPT",
+      "name": "Here For You",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-03-13",
+      "album_name": "Hi-Fi"
+    },
+    {
+      "id": "0VJpC8r35k9VmoeN5f5v4S",
+      "name": "Summer Nights",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-11-07",
+      "album_name": "Summer Nights"
+    },
+    {
+      "id": "6heVqynQCUlMII13RDghga",
+      "name": "Patient",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-08-20",
+      "album_name": "Patient"
+    },
+    {
+      "id": "3YxinLbGdSAOU4bHKnRBEW",
+      "name": "Sunshine",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-12-05",
+      "album_name": "Midsummer Dream"
+    },
+    {
+      "id": "1V0hB8onj7Kum1Zd3Ge63A",
+      "name": "Hour 24",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2020-10-27",
+      "album_name": "Hour 24"
+    },
+    {
+      "id": "1Z4CIlQ7P3b2WmAGBohifw",
+      "name": "In This Moment",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2025-12-05",
+      "album_name": "Midsummer Dream"
+    },
+    {
+      "id": "13cNauKnDa68mkX4O8Dt4X",
+      "name": "everyone is greedy",
+      "artists": [
+        "min.a",
+        "Laiko"
+      ],
+      "release_date": "2021-03-04",
+      "album_name": "everyone is greedy"
+    },
+    {
+      "id": "3CYqm5ZhVPnB0r7QBHbwdM",
+      "name": "Baby Blue",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-01-30",
+      "album_name": "Baby Blue"
+    },
+    {
+      "id": "4PhNwLY8xrHBSdDmewOlvI",
+      "name": "i take back what i said",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2021-07-15",
+      "album_name": "i take back what i said"
+    },
+    {
+      "id": "43kderpQUAD6IhZTcGAVZe",
+      "name": "Just You & I",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-03-13",
+      "album_name": "Just You & I"
+    },
+    {
+      "id": "01bmp4gqKT7XseI7HgsbKL",
+      "name": "i don't get a break",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-05-13",
+      "album_name": "i don't get a break"
+    },
+    {
+      "id": "0wGArU3eW0XO0XTkyyBGQH",
+      "name": "Waiting for You!",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-05-08",
+      "album_name": "Waiting for You!"
+    },
+    {
+      "id": "7L4jL0m5fHny32sDAf0Xvg",
+      "name": "say you'll be there",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-07-07",
+      "album_name": "say you'll be there"
+    },
+    {
+      "id": "2SATltYBghPpVkMvmU9csu",
+      "name": "I Was Falling in Love",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-08-07",
+      "album_name": "I Was Falling in Love"
+    },
+    {
+      "id": "3ANFKl4IvnxiW5xHsLkdrg",
+      "name": "headache",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-08-25",
+      "album_name": "headache"
+    },
+    {
+      "id": "1jvmS7AU6fj2xG1ooxLo54",
+      "name": "Baby Come Home",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-09-25",
+      "album_name": "Baby Come Home"
+    },
+    {
+      "id": "5ZJheSU2MxeYI7Hvdu2YWt",
+      "name": "what do i do",
+      "artists": [
+        "min.a",
+        "Laiko"
+      ],
+      "release_date": "2022-10-18",
+      "album_name": "i hope i get well soon"
+    },
+    {
+      "id": "0BEkIIXIwus59AuUUyTFXc",
+      "name": "Take Me To The Moon!",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-12-11",
+      "album_name": "Take Me To The Moon!"
+    },
+    {
+      "id": "7tygzFtkd3tUWr5dPHiTOd",
+      "name": "would u rather",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-10-18",
+      "album_name": "i hope i get well soon"
+    },
+    {
+      "id": "42uWGXRiKdjgeK13nYCHBk",
+      "name": "Love Me Right",
+      "artists": [
+        "MIZUKI"
+      ],
+      "release_date": "2026-12-11",
+      "album_name": "Take Me To The Moon!"
+    },
+    {
+      "id": "4CizWBY00HtwzxuoM7YHdy",
+      "name": "company",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-10-18",
+      "album_name": "i hope i get well soon"
+    },
+    {
+      "id": "0z6jdNUX9xlEtnPJ6kRPHd",
+      "name": "8bitcrush",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2022-10-18",
+      "album_name": "i hope i get well soon"
+    },
+    {
+      "id": "1NE9xHx0VxXufkiifQp8oQ",
+      "name": "bitter",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2023-09-08",
+      "album_name": "bitter"
+    },
+    {
+      "id": "4vQ2GsyzPGLdPsxBuQudCJ",
+      "name": "you don't get to say it first",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2024-03-08",
+      "album_name": "you don't get to say it first"
+    },
+    {
+      "id": "1cJAcVuz8CU6Gu3kQwZSx8",
+      "name": "skipping stones",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2024-04-12",
+      "album_name": "skipping stones"
+    },
+    {
+      "id": "4tadJJIpH4c6opdMRmNsgm",
+      "name": "wish you well",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2024-05-17",
+      "album_name": "are you watching at all?"
+    },
+    {
+      "id": "54WjbyNi6M7r1raOPgjGK6",
+      "name": "sunshower",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2024-05-17",
+      "album_name": "are you watching at all?"
+    },
+    {
+      "id": "35CKfHQim5LsoavaWd3KYe",
+      "name": "petty",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2024-05-17",
+      "album_name": "are you watching at all?"
+    },
+    {
+      "id": "20n5vcz3jAF9UgCOeXMbDS",
+      "name": "used to's",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2025-04-25",
+      "album_name": "used to's"
+    },
+    {
+      "id": "5k0J89eDkrlWirng4PYwJu",
+      "name": "bite",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2025-10-03",
+      "album_name": "bite"
+    },
+    {
+      "id": "6Z6Bpn0PhiP1hMRNlf2OmH",
+      "name": "good fight",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2026-02-27",
+      "album_name": "good fight"
+    },
+    {
+      "id": "4rPs8YAjqViGOFkopIUItq",
+      "name": "guess who?",
+      "artists": [
+        "min.a"
+      ],
+      "release_date": "2026-08-28",
+      "album_name": "guess who?"
+    }
+  ],
+  "last_synced": "2026-12-26 19:28"
 }

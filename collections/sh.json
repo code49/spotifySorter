@@ -1,0 +1,143 @@
+{
+  "slug": "sh",
+  "name": "sh",
+  "collection_type": "artist",
+  "target_playlist_id": "6RNAXSH3iIBIuhNv0CCmzL",
+  "artists": [
+    {
+      "id": "0z4BrD9oXnSUhUd80zLgCL",
+      "name": "Sung Holly"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "skip_appears_on_compilations": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [
+    "5eXKn1Y3Frk3jzbcjYBli3",
+    "2muVdjGRyMszfxlEinpddm",
+    "2225TEd891pc4AcV0HleRz",
+    "33Zm4RgR99HfHEjiRe3l0E",
+    "4XGTOk7DM7jAnkirTm40ZQ",
+    "4uwk8J8Z4j6uLN9JowAlCc",
+    "5PcoJtgiCPWAToxMwVFfsx",
+    "7kYftLa0m1I9zccR8tHXMT",
+    "4yjmrwXZEafbVhb79gHv2z",
+    "4K76cE1W5sb7JQxDeCrdVR",
+    "2xBCq3G6tgKRpe3pe0fGAn"
+  ],
+  "tracks": [
+    {
+      "id": "5eXKn1Y3Frk3jzbcjYBli3",
+      "name": "Simple",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2025-12-03",
+      "album_name": "Simple"
+    },
+    {
+      "id": "2muVdjGRyMszfxlEinpddm",
+      "name": "Second Guesser",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-02-13",
+      "album_name": "Second Guesser"
+    },
+    {
+      "id": "2225TEd891pc4AcV0HleRz",
+      "name": "Bruises",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-03-31",
+      "album_name": "Bruises"
+    },
+    {
+      "id": "33Zm4RgR99HfHEjiRe3l0E",
+      "name": "Only Takes One",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-05-08",
+      "album_name": "Only Takes One"
+    },
+    {
+      "id": "4XGTOk7DM7jAnkirTm40ZQ",
+      "name": "Angel",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-06-24",
+      "album_name": "Angel"
+    },
+    {
+      "id": "4uwk8J8Z4j6uLN9JowAlCc",
+      "name": "BIG SHOT",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-08-28",
+      "album_name": "BIG SHOT"
+    },
+    {
+      "id": "5PcoJtgiCPWAToxMwVFfsx",
+      "name": "LIGHTNING",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-10-14",
+      "album_name": "LIGHTNING"
+    },
+    {
+      "id": "7kYftLa0m1I9zccR8tHXMT",
+      "name": "BITE BACK!",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "4yjmrwXZEafbVhb79gHv2z",
+      "name": "MULHOLLAND DR.",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "4K76cE1W5sb7JQxDeCrdVR",
+      "name": "OVER UNDER",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    },
+    {
+      "id": "2xBCq3G6tgKRpe3pe0fGAn",
+      "name": "EVERYDAY",
+      "artists": [
+        "Sung Holly"
+      ],
+      "release_date": "2026-11-20",
+      "album_name": "IS FOUR YEARS A LONG TIME?"
+    }
+  ],
+  "last_synced": "2026-12-26 19:26"
+}

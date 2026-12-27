@@ -2,7 +2,7 @@
   "slug": "ls",
   "name": "ls",
   "collection_type": "artist",
-  "target_playlist_id": null,
+  "target_playlist_id": "0iGy6u5JIQEgysxXTpNqxG",
   "artists": [
     {
       "id": "4SpbR6yFEvexJuaBpgAU5p",
@@ -32,7 +32,683 @@
   "ignored_tracks": [],
   "ignored_album_ids": [],
   "pinned_track_ids": [],
-  "track_ids": [],
-  "tracks": [],
-  "last_synced": null
+  "track_ids": [
+    "4Rrv9oNClBhzKRfKwdkg99",
+    "296nXCOv97WJNRWzIBQnoj",
+    "37YoRLUu1qId0ewavgvnkG",
+    "5XO1SOADQxkdqGLFxX8rLN",
+    "6wBpO4Xc4YgShnENGSFA1M",
+    "7j1vFohEm1lbsctYY9gyGd",
+    "0JosgxxZKZ87QbW5TISJDE",
+    "4fsQ0K37TOXa3hEQfjEic1",
+    "7F0MuIk5glqtowCUjbn9es",
+    "21ApmVGIzIAIDSBdHu6SVt",
+    "1sZBzYhrQG40zcSuKkI93c",
+    "4pWhirHrE0xY4mPwDRMVfH",
+    "0THn1agoZT9wJXkITUz6dJ",
+    "1d6xaY4JvvqTWfgCeJAtWa",
+    "0GLXQAdrh4tdvz0JLw8DX8",
+    "3NJ5Ksj7LNbvfNgEtl3o6Z",
+    "51vRumtqbkNW9wrKfESwfu",
+    "6DSGb5CmwHX4pvclq8HUU1",
+    "4QhnNyKDsAkXPwHkSnuc89",
+    "0sNfFxw3pJkVmRsgY781vM",
+    "74cpuIw43kA8xPgbQEPdss",
+    "05RlBHEZg1RmL9DnPgv9Qq",
+    "1hXpqrmqmlYMfpF23fb8mK",
+    "1PeBPKbOCc370rnLKploBL",
+    "3d9qrCD7YR4dFTY0xIP8yq",
+    "74X2u8JMVooG2QbjRxXwR8",
+    "3o0Nlc7DVVC39pfv4nTi9Y",
+    "3m5PgWSClkZ44vdFmPiqpq",
+    "60JZB9waHUPWJTGbYO6kDB",
+    "4UXmlYr1AbcsWsIbrUz2DC",
+    "2O4Bb2WCkjlTPO827OnBMI",
+    "2GquhrcHbl2zOnF5javAFp",
+    "4lR8sYGMGZPvthF2yUfo7T",
+    "5fCKBIJ7BwaCpxxwZCbS5X",
+    "1LEeMr3Fpq8wH7j4Wbirew",
+    "5hfKDfqthxHt6xsgCjimuO",
+    "3AoEQRuFf8zVXWqSLo2UOi",
+    "411fZBnpfU4eIDIZmDKswx",
+    "7vjfnsnDXZGK4PSq54ISjc",
+    "3druZC9WrM7UUv82PX0SfA",
+    "21ZvC8aUTJIe5IBT34sLbG",
+    "0zgiDnbDryMxEurtC0o5Ne",
+    "2FktPXK8yLMFyx6ZTQtRSm",
+    "406IpEtZPvbxApWTGM3twY",
+    "6efcMTYO2lJ0zcpQEPk8m1",
+    "5o4U0weUIAXolji4sEAnjI",
+    "1Hw8WhXlRjfUFDMykf92gA",
+    "0M47xHUyYQvhSnso8GFHSA",
+    "0VdikQbDdOqxdWQyYsLmne",
+    "1uB20TujpjHQZpFRxsbnI7",
+    "2N9miXnewVmUrgl6JSK1FI",
+    "2CfVDYfw0B4WUHaWxyjsU3",
+    "7Cy79KgYPsjOTX7VITI1U1",
+    "0mgbaZyS4BCJjJ3EeG0TXm",
+    "41d2WjuL0ikRKVjxmL7ZFz",
+    "0HsgIz531mkdxly35wKcwj",
+    "27UQUnxpR2e8zrrMUVcbc9",
+    "5JDDrQN4rzCOo6UniZEwq0",
+    "6dPtt7EhUj8YQQ0IFVCQRm",
+    "7r2SJUMWUwghdXczQDSYST",
+    "49CeyCugXaZV05J82ejVQh",
+    "3GY9Xp0U5rb7qYQVRSQqwh",
+    "5oVTzymB1OsLk3qsEHndYQ",
+    "6fl4Gu0lJm5hc8FM5JzCZD",
+    "5MOIAV008posdOGmxiJBsi",
+    "6Ygy2plo12TdF66rUjaMML"
+  ],
+  "tracks": [
+    {
+      "id": "4Rrv9oNClBhzKRfKwdkg99",
+      "name": "The World Is My Oyster",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-05-02",
+      "album_name": "FEARLESS"
+    },
+    {
+      "id": "296nXCOv97WJNRWzIBQnoj",
+      "name": "FEARLESS",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-05-02",
+      "album_name": "FEARLESS"
+    },
+    {
+      "id": "37YoRLUu1qId0ewavgvnkG",
+      "name": "Blue Flame",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-05-02",
+      "album_name": "FEARLESS"
+    },
+    {
+      "id": "5XO1SOADQxkdqGLFxX8rLN",
+      "name": "The Great Mermaid",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-05-02",
+      "album_name": "FEARLESS"
+    },
+    {
+      "id": "6wBpO4Xc4YgShnENGSFA1M",
+      "name": "Sour Grapes",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-05-02",
+      "album_name": "FEARLESS"
+    },
+    {
+      "id": "7j1vFohEm1lbsctYY9gyGd",
+      "name": "Raise y_our glass",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2022-08-09",
+      "album_name": "Raise y_our glass"
+    },
+    {
+      "id": "0JosgxxZKZ87QbW5TISJDE",
+      "name": "The Hydra",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-10-17",
+      "album_name": "ANTIFRAGILE"
+    },
+    {
+      "id": "4fsQ0K37TOXa3hEQfjEic1",
+      "name": "ANTIFRAGILE",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-10-17",
+      "album_name": "ANTIFRAGILE"
+    },
+    {
+      "id": "7F0MuIk5glqtowCUjbn9es",
+      "name": "Impurities",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-10-17",
+      "album_name": "ANTIFRAGILE"
+    },
+    {
+      "id": "21ApmVGIzIAIDSBdHu6SVt",
+      "name": "No Celestial",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-10-17",
+      "album_name": "ANTIFRAGILE"
+    },
+    {
+      "id": "1sZBzYhrQG40zcSuKkI93c",
+      "name": "Good Parts (when the quality is bad but I am)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2022-10-17",
+      "album_name": "ANTIFRAGILE"
+    },
+    {
+      "id": "4pWhirHrE0xY4mPwDRMVfH",
+      "name": "Last Christmas",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2022-12-01",
+      "album_name": "Last Christmas"
+    },
+    {
+      "id": "0THn1agoZT9wJXkITUz6dJ",
+      "name": "Choices",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-01-08",
+      "album_name": "Choices"
+    },
+    {
+      "id": "1d6xaY4JvvqTWfgCeJAtWa",
+      "name": "I ≠ DOLL",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2023-01-09",
+      "album_name": "I ≠ DOLL"
+    },
+    {
+      "id": "0GLXQAdrh4tdvz0JLw8DX8",
+      "name": "love you twice",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2023-03-14",
+      "album_name": "love you twice"
+    },
+    {
+      "id": "3NJ5Ksj7LNbvfNgEtl3o6Z",
+      "name": "Burn the Bridge",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "51vRumtqbkNW9wrKfESwfu",
+      "name": "UNFORGIVEN (feat. Nile Rodgers)",
+      "artists": [
+        "LE SSERAFIM",
+        "Nile Rodgers"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "6DSGb5CmwHX4pvclq8HUU1",
+      "name": "No-Return (Into the unknown)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "4QhnNyKDsAkXPwHkSnuc89",
+      "name": "Eve, Psyche & The Bluebeard’s wife",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "0sNfFxw3pJkVmRsgY781vM",
+      "name": "FEARNOT (Between you, me and the lamppost)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "74cpuIw43kA8xPgbQEPdss",
+      "name": "Flash Forward",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "05RlBHEZg1RmL9DnPgv9Qq",
+      "name": "Fire in the belly",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-05-01",
+      "album_name": "UNFORGIVEN"
+    },
+    {
+      "id": "1hXpqrmqmlYMfpF23fb8mK",
+      "name": "Guardian",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-06-09",
+      "album_name": "BASTIONS OST Part.4"
+    },
+    {
+      "id": "1PeBPKbOCc370rnLKploBL",
+      "name": "ジュエリー (Prod. imase)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-07-25",
+      "album_name": "ジュエリー (Prod. imase)"
+    },
+    {
+      "id": "3d9qrCD7YR4dFTY0xIP8yq",
+      "name": "blessing in disguise",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2023-08-14",
+      "album_name": "blessing in disguise"
+    },
+    {
+      "id": "74X2u8JMVooG2QbjRxXwR8",
+      "name": "Perfect Night",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-10-27",
+      "album_name": "Perfect Night"
+    },
+    {
+      "id": "3o0Nlc7DVVC39pfv4nTi9Y",
+      "name": "ドレスコード (Prod. imase)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2023-11-19",
+      "album_name": "ドレスコード (Prod. imase)"
+    },
+    {
+      "id": "3m5PgWSClkZ44vdFmPiqpq",
+      "name": "Yes or No (Feat. 허윤진 of LE SSERAFIM, Crush)",
+      "artists": [
+        "GroovyRoom",
+        "HUH YUNJIN",
+        "Crush"
+      ],
+      "release_date": "2024-01-17",
+      "album_name": "Yes or No"
+    },
+    {
+      "id": "60JZB9waHUPWJTGbYO6kDB",
+      "name": "STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM)",
+      "artists": [
+        "MAX",
+        "HUH YUNJIN"
+      ],
+      "release_date": "2024-02-09",
+      "album_name": "STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM)"
+    },
+    {
+      "id": "4UXmlYr1AbcsWsIbrUz2DC",
+      "name": "Good Bones",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-02-19",
+      "album_name": "EASY"
+    },
+    {
+      "id": "2O4Bb2WCkjlTPO827OnBMI",
+      "name": "EASY",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-02-19",
+      "album_name": "EASY"
+    },
+    {
+      "id": "2GquhrcHbl2zOnF5javAFp",
+      "name": "Swan Song",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-02-19",
+      "album_name": "EASY"
+    },
+    {
+      "id": "4lR8sYGMGZPvthF2yUfo7T",
+      "name": "Smart",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-02-19",
+      "album_name": "EASY"
+    },
+    {
+      "id": "5fCKBIJ7BwaCpxxwZCbS5X",
+      "name": "We got so much",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-02-19",
+      "album_name": "EASY"
+    },
+    {
+      "id": "1LEeMr3Fpq8wH7j4Wbirew",
+      "name": "spruce (feat. KIM CHAEWON)",
+      "artists": [
+        "Tori Kelly",
+        "KIM CHAEWON"
+      ],
+      "release_date": "2024-04-05",
+      "album_name": "TORI."
+    },
+    {
+      "id": "5hfKDfqthxHt6xsgCjimuO",
+      "name": "Chasing Lightning",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-08-30",
+      "album_name": "CRAZY"
+    },
+    {
+      "id": "3AoEQRuFf8zVXWqSLo2UOi",
+      "name": "CRAZY",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-08-30",
+      "album_name": "CRAZY"
+    },
+    {
+      "id": "411fZBnpfU4eIDIZmDKswx",
+      "name": "Pierrot",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-08-30",
+      "album_name": "CRAZY"
+    },
+    {
+      "id": "7vjfnsnDXZGK4PSq54ISjc",
+      "name": "1-800-hot-n-fun",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-08-30",
+      "album_name": "CRAZY"
+    },
+    {
+      "id": "3druZC9WrM7UUv82PX0SfA",
+      "name": "Crazier",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-08-30",
+      "album_name": "CRAZY"
+    },
+    {
+      "id": "21ZvC8aUTJIe5IBT34sLbG",
+      "name": "Star Signs",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2024-11-12",
+      "album_name": "Star Signs"
+    },
+    {
+      "id": "0zgiDnbDryMxEurtC0o5Ne",
+      "name": "jellyfish",
+      "artists": [
+        "HUH YUNJIN"
+      ],
+      "release_date": "2025-01-10",
+      "album_name": "jellyfish"
+    },
+    {
+      "id": "2FktPXK8yLMFyx6ZTQtRSm",
+      "name": "Born Fire",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-03-14",
+      "album_name": "HOT"
+    },
+    {
+      "id": "406IpEtZPvbxApWTGM3twY",
+      "name": "HOT",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-03-14",
+      "album_name": "HOT"
+    },
+    {
+      "id": "6efcMTYO2lJ0zcpQEPk8m1",
+      "name": "Come Over",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-03-14",
+      "album_name": "HOT"
+    },
+    {
+      "id": "5o4U0weUIAXolji4sEAnjI",
+      "name": "Ash",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-03-14",
+      "album_name": "HOT"
+    },
+    {
+      "id": "1Hw8WhXlRjfUFDMykf92gA",
+      "name": "So Cynical (Badum)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-03-14",
+      "album_name": "HOT"
+    },
+    {
+      "id": "0M47xHUyYQvhSnso8GFHSA",
+      "name": "Kawaii (Prod. Gen Hoshino)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-06-23",
+      "album_name": "DIFFERENT"
+    },
+    {
+      "id": "0VdikQbDdOqxdWQyYsLmne",
+      "name": "butterflies (feat. TAEHYUN of TOMORROW X TOGETHER & Kim Chaewon of LE SSERAFIM)",
+      "artists": [
+        "JVKE",
+        "TOMORROW X TOGETHER",
+        "LE SSERAFIM",
+        "TAEHYUN",
+        "KIM CHAEWON"
+      ],
+      "release_date": "2025-07-10",
+      "album_name": "butterflies (feat. TAEHYUN of TOMORROW X TOGETHER & Kim Chaewon of LE SSERAFIM)"
+    },
+    {
+      "id": "1uB20TujpjHQZpFRxsbnI7",
+      "name": "the NOISE (Contains a Samples of 夜に駆ける)",
+      "artists": [
+        "LE SSERAFIM",
+        "YOASOBI"
+      ],
+      "release_date": "2025-09-26",
+      "album_name": "the NOISE (Contains a Samples of 夜に駆ける)"
+    },
+    {
+      "id": "2N9miXnewVmUrgl6JSK1FI",
+      "name": "SPAGHETTI",
+      "artists": [
+        "LE SSERAFIM",
+        "j-hope"
+      ],
+      "release_date": "2025-10-24",
+      "album_name": "SPAGHETTI"
+    },
+    {
+      "id": "2CfVDYfw0B4WUHaWxyjsU3",
+      "name": "Pearlies (My oyster is the world)",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2025-10-24",
+      "album_name": "SPAGHETTI"
+    },
+    {
+      "id": "7Cy79KgYPsjOTX7VITI1U1",
+      "name": "CELEBRATION",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-04-24",
+      "album_name": "CELEBRATION"
+    },
+    {
+      "id": "0mgbaZyS4BCJjJ3EeG0TXm",
+      "name": "Pureflow",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "41d2WjuL0ikRKVjxmL7ZFz",
+      "name": "BOOMPALA",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "0HsgIz531mkdxly35wKcwj",
+      "name": "Creatures",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "27UQUnxpR2e8zrrMUVcbc9",
+      "name": "iffy iffy",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "5JDDrQN4rzCOo6UniZEwq0",
+      "name": "Need Your Company",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "6dPtt7EhUj8YQQ0IFVCQRm",
+      "name": "Sonder",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "7r2SJUMWUwghdXczQDSYST",
+      "name": "Saki (feat. Aliyah's Interlude)",
+      "artists": [
+        "LE SSERAFIM",
+        "Aliyah's Interlude"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "49CeyCugXaZV05J82ejVQh",
+      "name": "Irony",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "3GY9Xp0U5rb7qYQVRSQqwh",
+      "name": "Trust Exercise",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "5oVTzymB1OsLk3qsEHndYQ",
+      "name": "Liminal Space",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-05-22",
+      "album_name": "'PUREFLOW', Pt. 1"
+    },
+    {
+      "id": "6fl4Gu0lJm5hc8FM5JzCZD",
+      "name": "ICONIC BY MISTAKE",
+      "artists": [
+        "LE SSERAFIM",
+        "ILLIT",
+        "KATSEYE"
+      ],
+      "release_date": "2026-06-12",
+      "album_name": "ICONIC BY MISTAKE"
+    },
+    {
+      "id": "5MOIAV008posdOGmxiJBsi",
+      "name": "Made My Night",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-09-11",
+      "album_name": "Made My Night"
+    },
+    {
+      "id": "6Ygy2plo12TdF66rUjaMML",
+      "name": "AEIOU",
+      "artists": [
+        "LE SSERAFIM"
+      ],
+      "release_date": "2026-09-11",
+      "album_name": "Made My Night"
+    }
+  ],
+  "last_synced": "2026-12-26 19:27"
 }
