@@ -1,0 +1,795 @@
+{
+  "slug": "valorant",
+  "name": "valorant",
+  "collection_type": "artist",
+  "target_playlist_id": "6pVTywuKqk9BX1jki9SFp4",
+  "artists": [
+    {
+      "id": "3wrFoI9EVjWg6m8xXeWr5t",
+      "name": "VALORANT"
+    }
+  ],
+  "rules": {
+    "include_groups": [
+      "album",
+      "single"
+    ],
+    "include_appears_on": true,
+    "skip_appears_on_compilations": true,
+    "dedupe_strategy": "first_appearance",
+    "order_mode": "chronological",
+    "use_ai_variant_filter": true,
+    "ai_instructions": "Keep only original song releases. Exclude remixes, sped-up or slowed edits, instrumentals, live recordings, karaoke/commentary tracks, and alternate-language re-recordings (such as English, Japanese, or Korean versions) of songs that already exist."
+  },
+  "ignored_track_ids": [],
+  "ignored_tracks": [],
+  "ignored_album_ids": [],
+  "pinned_track_ids": [],
+  "track_ids": [
+    "5ZZ6MnHa8GzJG4YKhwPkIK",
+    "3tFXXckMDYbqjl80HjFKC0",
+    "02d1zKTPC4F7x9bCJOxhm3",
+    "3nh6Moj9U4PmjzALwwu50Y",
+    "2iCYVdOEuLer5AFrY54hOP",
+    "2ELOJEgtBekBzDmeMyLVfc",
+    "3qtqBk4qeLGHvDNmytwQOp",
+    "5cK2V7WweyHWKeHLqJoJ4L",
+    "7DRDufzLV8vbLRPdkJIqWq",
+    "1JvSKSniytmbIVxvPiuHEb",
+    "5MJpVEM572GXQ0UVQOhBZt",
+    "4cYahO0S3ZiwUUbeL4WUZu",
+    "672x7y7y8CwDfKUnhYOq82",
+    "2xrZigyBY4j8qNb6iCw6SE",
+    "4tVk1rFHJk3uYVcGXw4yhY",
+    "3WfzlpZTlIjBdRWNSQXzeg",
+    "6QMVWYWBjoQlTCWhNR0lB7",
+    "3GETs3o61jDpeLsnZBYVAA",
+    "3JiP85TJ0CcvWIYcrQm92o",
+    "5pkqN8A6vyZp3qmUZK41zc",
+    "34fwxFg4ONsPUYVzKaBMX9",
+    "1NbQx8F72sSdsPI92CBNbO",
+    "7KTrKbQKvEfx24HIpjD70u",
+    "44o577LFZHXt1lB5vXJvA2",
+    "6JemiI83tiXsztQAVEmMFT",
+    "5LsdMS59gJEuf4seMJJSlg",
+    "0O1cndbPYtRcvONCs0khHB",
+    "4VP3M1k4k0S0zoWpTuOW3t",
+    "0g42J6R6FUL17EDWdKoA2p",
+    "3jQJ085MQnqRI7TKd1aEup",
+    "76MmGJ1Jy9FJb7222TmOtj",
+    "4GcuL3I4ptL89iDeTNyDoa",
+    "5JZBLTMn9HL13RrhxZdSRC",
+    "3i5wRYnpDLZoqEbXp5Vg2X",
+    "5Q1Giip7SEkkJY1J8jqw9Y",
+    "3aTzztUOMysKMEydl6i6SC",
+    "7t5a3kIlFoFCNyKUbllQ13",
+    "0ZxfmLg2gq4alz2uufnKiK",
+    "723pOuBFWRvC4dSUw5SCZF",
+    "0K8ur6H10ssUDCAt70rzpe",
+    "1KP03zVTQ0SXVjL0wP2G37",
+    "0NrObqc8nK1XcDNPJNBKRV",
+    "1HMm6tnMBge4Mb1CjsPxAP",
+    "5ZenLPQegJ5KOIMntM6Qiu",
+    "1hd0N4PbiheOgLhoHmVDTI",
+    "00sKOp4vdPVX7H2N9LeQ0w",
+    "3K9fpLCqEwqYZPEsUfuowI",
+    "5oRNPd9tI4GbJ0Jtpv5LC0",
+    "2Esh0IosTyp9XLG0nSL3hz",
+    "7MB3C0RWsQ1kaEAvoe7FQi",
+    "3Ql71wXCJA58TY7VeYEYIZ",
+    "51Xbvv48cHKB5TiUQowktL",
+    "4rDKyQvJiMmDbSqH5AbKxh",
+    "2qR93uvz6IDAhlOh9JDIOz",
+    "1susvnKQ4rmj5AyAC1YuPR",
+    "0GRhBpD36Iu7ur3fUUJgzN",
+    "4izeeSsA3Ft1oBKDSaXmFX",
+    "5ppdmIeHPG2qLHm0SsmqfB",
+    "0l1KwXejNQ1iIZ9A3La6HF",
+    "5NN7JZx2DxnX2eFMmyFwgT",
+    "4w8r0yLFI8oFrOXzPViikg",
+    "3Lnw56zn0t1pUyDTHiiMmG",
+    "4kEMzqduaS6Y6U7iwwEuxy",
+    "6XZ5emkGiXmX3T77PhIKam",
+    "4LBcXkGEtGy0eYUL6S9E0j",
+    "5wKphm4WthOzVmT3lyqFOn"
+  ],
+  "tracks": [
+    {
+      "id": "5ZZ6MnHa8GzJG4YKhwPkIK",
+      "name": "Watch",
+      "artists": [
+        "Stella Mwangi",
+        "VALORANT"
+      ],
+      "release_date": "2021-06-21",
+      "album_name": "Watch"
+    },
+    {
+      "id": "3tFXXckMDYbqjl80HjFKC0",
+      "name": "Ignition",
+      "artists": [
+        "VALORANT",
+        "LICK"
+      ],
+      "release_date": "2021-07-02",
+      "album_name": "Ignition"
+    },
+    {
+      "id": "02d1zKTPC4F7x9bCJOxhm3",
+      "name": "Die For You",
+      "artists": [
+        "VALORANT",
+        "Grabbitz"
+      ],
+      "release_date": "2021-11-22",
+      "album_name": "Die For You"
+    },
+    {
+      "id": "3nh6Moj9U4PmjzALwwu50Y",
+      "name": "Can't Slow Me Down",
+      "artists": [
+        "VALORANT",
+        "MIRANI",
+        "lIlBOI",
+        "GroovyRoom"
+      ],
+      "release_date": "2022-02-15",
+      "album_name": "Can't Slow Me Down"
+    },
+    {
+      "id": "2iCYVdOEuLer5AFrY54hOP",
+      "name": "Karanlığın",
+      "artists": [
+        "VALORANT",
+        "Helin",
+        "ARB4"
+      ],
+      "release_date": "2022-04-24",
+      "album_name": "Karanlığın"
+    },
+    {
+      "id": "2ELOJEgtBekBzDmeMyLVfc",
+      "name": "Casa de Vidro",
+      "artists": [
+        "VALORANT",
+        "Victor Pozas",
+        "Moonsailor",
+        "Bia Caboz"
+      ],
+      "release_date": "2022-06-15",
+      "album_name": "Casa de Vidro"
+    },
+    {
+      "id": "3qtqBk4qeLGHvDNmytwQOp",
+      "name": "Fire Again",
+      "artists": [
+        "VALORANT",
+        "Ashnikko"
+      ],
+      "release_date": "2022-08-22",
+      "album_name": "Fire Again"
+    },
+    {
+      "id": "5cK2V7WweyHWKeHLqJoJ4L",
+      "name": "RAJA",
+      "artists": [
+        "ARB4",
+        "Tienas",
+        "VALORANT",
+        "Mangal Suvarnan"
+      ],
+      "release_date": "2022-10-13",
+      "album_name": "RAJA"
+    },
+    {
+      "id": "7DRDufzLV8vbLRPdkJIqWq",
+      "name": "All Eyes On Me",
+      "artists": [
+        "VALORANT",
+        "Jean Deaux",
+        "WHIPPED CREAM"
+      ],
+      "release_date": "2022-11-08",
+      "album_name": "All Eyes On Me"
+    },
+    {
+      "id": "1JvSKSniytmbIVxvPiuHEb",
+      "name": "DIMENSIONAL",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "5MJpVEM572GXQ0UVQOhBZt",
+      "name": "NIGHTFALL",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "4cYahO0S3ZiwUUbeL4WUZu",
+      "name": "CLIMB",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "672x7y7y8CwDfKUnhYOq82",
+      "name": "ARSENAL",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "2xrZigyBY4j8qNb6iCw6SE",
+      "name": "CLAIM IT",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "4tVk1rFHJk3uYVcGXw4yhY",
+      "name": "HEAD COUNT",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "3WfzlpZTlIjBdRWNSQXzeg",
+      "name": "HINDSIGHT",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "6QMVWYWBjoQlTCWhNR0lB7",
+      "name": "REFRESH",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "3GETs3o61jDpeLsnZBYVAA",
+      "name": "THE BAG",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "3JiP85TJ0CcvWIYcrQm92o",
+      "name": "LOCK IT IN",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2022-12-14",
+      "album_name": "MV//MNT"
+    },
+    {
+      "id": "5pkqN8A6vyZp3qmUZK41zc",
+      "name": "VISIONS",
+      "artists": [
+        "eaJ",
+        "Safari Riot",
+        "VALORANT"
+      ],
+      "release_date": "2023-01-05",
+      "album_name": "VISIONS"
+    },
+    {
+      "id": "34fwxFg4ONsPUYVzKaBMX9",
+      "name": "LIMITLESS",
+      "artists": [
+        "Shyloom",
+        "VALORANT"
+      ],
+      "release_date": "2023-02-17",
+      "album_name": "LIMITLESS"
+    },
+    {
+      "id": "1NbQx8F72sSdsPI92CBNbO",
+      "name": ">one (greater than one)",
+      "artists": [
+        "VALORANT",
+        "ericdoa"
+      ],
+      "release_date": "2023-03-04",
+      "album_name": ">one (greater than one)"
+    },
+    {
+      "id": "7KTrKbQKvEfx24HIpjD70u",
+      "name": "REFLECTIONS",
+      "artists": [
+        "VALORANT",
+        "David Yousefi",
+        "Bryan Nguyen",
+        "Ghostwriter",
+        "SWEEP"
+      ],
+      "release_date": "2023-06-12",
+      "album_name": "REFLECTIONS"
+    },
+    {
+      "id": "44o577LFZHXt1lB5vXJvA2",
+      "name": "Ticking Away",
+      "artists": [
+        "VALORANT",
+        "Grabbitz",
+        "bbno$"
+      ],
+      "release_date": "2023-07-31",
+      "album_name": "Ticking Away"
+    },
+    {
+      "id": "6JemiI83tiXsztQAVEmMFT",
+      "name": "Savior",
+      "artists": [
+        "VALORANT",
+        "One True God"
+      ],
+      "release_date": "2023-08-11",
+      "album_name": "Savior"
+    },
+    {
+      "id": "5LsdMS59gJEuf4seMJJSlg",
+      "name": "RE-IGNITION",
+      "artists": [
+        "VALORANT",
+        "ARB4",
+        "Jazz Alonso",
+        "Emei"
+      ],
+      "release_date": "2023-08-31",
+      "album_name": "RE-IGNITION"
+    },
+    {
+      "id": "0O1cndbPYtRcvONCs0khHB",
+      "name": "RENEGADE",
+      "artists": [
+        "VALORANT",
+        "99 God",
+        "C103"
+      ],
+      "release_date": "2023-10-19",
+      "album_name": "MYTH.mix"
+    },
+    {
+      "id": "4VP3M1k4k0S0zoWpTuOW3t",
+      "name": "IN THE RING",
+      "artists": [
+        "VALORANT",
+        "Don·Jessie"
+      ],
+      "release_date": "2023-10-19",
+      "album_name": "MYTH.mix"
+    },
+    {
+      "id": "0g42J6R6FUL17EDWdKoA2p",
+      "name": "STANDING TALL",
+      "artists": [
+        "VALORANT",
+        "David Donges",
+        "Jason Chu"
+      ],
+      "release_date": "2023-10-19",
+      "album_name": "MYTH.mix"
+    },
+    {
+      "id": "3jQJ085MQnqRI7TKd1aEup",
+      "name": "MIND THE DROP",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "76MmGJ1Jy9FJb7222TmOtj",
+      "name": "TRANQUIL",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "4GcuL3I4ptL89iDeTNyDoa",
+      "name": "PRESTIGE",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "5JZBLTMn9HL13RrhxZdSRC",
+      "name": "LA CRIATURA",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "3i5wRYnpDLZoqEbXp5Vg2X",
+      "name": "CALAMITOUS",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "5Q1Giip7SEkkJY1J8jqw9Y",
+      "name": "HEIST",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "3aTzztUOMysKMEydl6i6SC",
+      "name": "LEGACY",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "7t5a3kIlFoFCNyKUbllQ13",
+      "name": "LOUDER",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "0ZxfmLg2gq4alz2uufnKiK",
+      "name": "GENESIS",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "723pOuBFWRvC4dSUw5SCZF",
+      "name": "DEAD ON ARRIVAL",
+      "artists": [
+        "VALORANT",
+        "Shyloom"
+      ],
+      "release_date": "2023-12-07",
+      "album_name": "MV//MNT VOL. 02"
+    },
+    {
+      "id": "0K8ur6H10ssUDCAt70rzpe",
+      "name": "Míranos",
+      "artists": [
+        "VALORANT",
+        "SpreadLof"
+      ],
+      "release_date": "2024-03-14",
+      "album_name": "Míranos"
+    },
+    {
+      "id": "1KP03zVTQ0SXVjL0wP2G37",
+      "name": "2WORLDS",
+      "artists": [
+        "Madge",
+        "VALORANT"
+      ],
+      "release_date": "2024-04-11",
+      "album_name": "2WORLDS"
+    },
+    {
+      "id": "0NrObqc8nK1XcDNPJNBKRV",
+      "name": "UNDEFEATED",
+      "artists": [
+        "XG",
+        "VALORANT"
+      ],
+      "release_date": "2024-04-12",
+      "album_name": "UNDEFEATED"
+    },
+    {
+      "id": "1HMm6tnMBge4Mb1CjsPxAP",
+      "name": "Villain (Take the Shot)",
+      "artists": [
+        "VALORANT",
+        "Barns Courtney",
+        "ARB4",
+        "Eytan Peled"
+      ],
+      "release_date": "2024-05-03",
+      "album_name": "Villain (Take the Shot)"
+    },
+    {
+      "id": "5ZenLPQegJ5KOIMntM6Qiu",
+      "name": "SUPERPOWER",
+      "artists": [
+        "VALORANT",
+        "KISS OF LIFE",
+        "Mark Tuan"
+      ],
+      "release_date": "2024-07-23",
+      "album_name": "SUPERPOWER"
+    },
+    {
+      "id": "1hd0N4PbiheOgLhoHmVDTI",
+      "name": "RUN!",
+      "artists": [
+        "VALORANT",
+        "Odetari",
+        "Lay Bankz"
+      ],
+      "release_date": "2024-08-07",
+      "album_name": "RUN! (feat. Lay Bankz)"
+    },
+    {
+      "id": "00sKOp4vdPVX7H2N9LeQ0w",
+      "name": "VYSE",
+      "artists": [
+        "VALORANT",
+        "Kordhell"
+      ],
+      "release_date": "2024-08-23",
+      "album_name": "VYSE"
+    },
+    {
+      "id": "3K9fpLCqEwqYZPEsUfuowI",
+      "name": "Gotcha Back",
+      "artists": [
+        "VALORANT",
+        "ARB4",
+        "Tienas"
+      ],
+      "release_date": "2024-12-06",
+      "album_name": "MV//MNT VOL. 03"
+    },
+    {
+      "id": "5oRNPd9tI4GbJ0Jtpv5LC0",
+      "name": "When the World Ends",
+      "artists": [
+        "VALORANT",
+        "Raiden",
+        "jeonghyeon"
+      ],
+      "release_date": "2024-12-06",
+      "album_name": "MV//MNT VOL. 03"
+    },
+    {
+      "id": "2Esh0IosTyp9XLG0nSL3hz",
+      "name": "Stay Awake",
+      "artists": [
+        "VALORANT",
+        "Willim",
+        "HAOO"
+      ],
+      "release_date": "2024-12-06",
+      "album_name": "MV//MNT VOL. 03"
+    },
+    {
+      "id": "7MB3C0RWsQ1kaEAvoe7FQi",
+      "name": "Closer",
+      "artists": [
+        "VALORANT",
+        "stains",
+        "Flaye"
+      ],
+      "release_date": "2024-12-06",
+      "album_name": "MV//MNT VOL. 03"
+    },
+    {
+      "id": "3Ql71wXCJA58TY7VeYEYIZ",
+      "name": "my lawyer said don't",
+      "artists": [
+        "VALORANT",
+        "8AE"
+      ],
+      "release_date": "2025-01-06",
+      "album_name": "my lawyer said don't"
+    },
+    {
+      "id": "51Xbvv48cHKB5TiUQowktL",
+      "name": "ONE PUNCH",
+      "artists": [
+        "MILLI",
+        "VALORANT"
+      ],
+      "release_date": "2025-02-13",
+      "album_name": "ONE PUNCH"
+    },
+    {
+      "id": "4rDKyQvJiMmDbSqH5AbKxh",
+      "name": "EGO",
+      "artists": [
+        "Qing Madi",
+        "VALORANT"
+      ],
+      "release_date": "2025-06-02",
+      "album_name": "EGO"
+    },
+    {
+      "id": "2qR93uvz6IDAhlOh9JDIOz",
+      "name": "Les rêves d’hier",
+      "artists": [
+        "VALORANT",
+        "VERDAUNT",
+        "Marylou Larson"
+      ],
+      "release_date": "2025-06-22",
+      "album_name": "Les rêves d’hier"
+    },
+    {
+      "id": "1susvnKQ4rmj5AyAC1YuPR",
+      "name": "Shinpai Muyou",
+      "artists": [
+        "千葉雄喜",
+        "VALORANT"
+      ],
+      "release_date": "2025-07-11",
+      "album_name": "Shinpai Muyou"
+    },
+    {
+      "id": "0GRhBpD36Iu7ur3fUUJgzN",
+      "name": "You Call Me Reckless",
+      "artists": [
+        "F.O.O.L",
+        "Essenger",
+        "Life Awaits",
+        "VALORANT"
+      ],
+      "release_date": "2025-08-14",
+      "album_name": "You Call Me Reckless"
+    },
+    {
+      "id": "4izeeSsA3Ft1oBKDSaXmFX",
+      "name": "in my zone",
+      "artists": [
+        "VALORANT",
+        "bbno$"
+      ],
+      "release_date": "2025-08-18",
+      "album_name": "in my zone"
+    },
+    {
+      "id": "5ppdmIeHPG2qLHm0SsmqfB",
+      "name": "Last Shot",
+      "artists": [
+        "VALORANT",
+        "templuv",
+        "347aidan"
+      ],
+      "release_date": "2025-09-03",
+      "album_name": "Last Shot"
+    },
+    {
+      "id": "0l1KwXejNQ1iIZ9A3La6HF",
+      "name": "Toxic",
+      "artists": [
+        "VALORANT",
+        "KiNG MALA",
+        "AUDREY NUNA"
+      ],
+      "release_date": "2026-01-05",
+      "album_name": "Toxic"
+    },
+    {
+      "id": "5NN7JZx2DxnX2eFMmyFwgT",
+      "name": "Chaos In The House - Valorant Masters London",
+      "artists": [
+        "Che Lingo",
+        "VALORANT"
+      ],
+      "release_date": "2026-05-28",
+      "album_name": "Chaos In The House (Valorant Masters London)"
+    },
+    {
+      "id": "4w8r0yLFI8oFrOXzPViikg",
+      "name": "La Lumière",
+      "artists": [
+        "VALORANT",
+        "Willim",
+        "Mr. He"
+      ],
+      "release_date": "2026-08-01",
+      "album_name": "La Lumière"
+    },
+    {
+      "id": "3Lnw56zn0t1pUyDTHiiMmG",
+      "name": "superHuman",
+      "artists": [
+        "AUDREY NUNA",
+        "VALORANT"
+      ],
+      "release_date": "2026-08-07",
+      "album_name": "superHuman"
+    },
+    {
+      "id": "4kEMzqduaS6Y6U7iwwEuxy",
+      "name": "Faz o Mundo Ouvir",
+      "artists": [
+        "VALORANT",
+        "PRISCILLA",
+        "Rincon Sapiência"
+      ],
+      "release_date": "2026-08-26",
+      "album_name": "Faz o Mundo Ouvir"
+    },
+    {
+      "id": "6XZ5emkGiXmX3T77PhIKam",
+      "name": "If The Sun Burns Out Tonight",
+      "artists": [
+        "VALORANT",
+        "Grabbitz",
+        "Oli Sykes",
+        "Courtney LaPlante"
+      ],
+      "release_date": "2026-09-16",
+      "album_name": "If The Sun Burns Out Tonight"
+    },
+    {
+      "id": "4LBcXkGEtGy0eYUL6S9E0j",
+      "name": "It's You",
+      "artists": [
+        "VALORANT",
+        "Karencici"
+      ],
+      "release_date": "2026-10-17",
+      "album_name": "It's You"
+    },
+    {
+      "id": "5wKphm4WthOzVmT3lyqFOn",
+      "name": "Only Us - from the VALORANT Short Film OPERATION NIGHTFALL",
+      "artists": [
+        "VALORANT",
+        "Boys Noize",
+        "UZI",
+        "slayr"
+      ],
+      "release_date": "2026-12-10",
+      "album_name": "Only Us (from the VALORANT Short Film OPERATION NIGHTFALL)"
+    }
+  ],
+  "last_synced": "2026-12-28 23:06"
+}
